@@ -43,6 +43,23 @@
     });
   }
 
+  // ---------- Phone menu: opens a full-screen list of sections ----------
+  const menuBtn = document.querySelector('.menu-btn');
+  const menu = document.getElementById('menu');
+  if (menuBtn && menu) {
+    const setOpen = (open) => {
+      menu.hidden = !open;
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.textContent = open ? 'Close' : 'Menu';
+      document.body.style.overflow = open ? 'hidden' : '';
+    };
+    menuBtn.addEventListener('click', () => setOpen(menu.hidden));
+    menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !menu.hidden) { setOpen(false); menuBtn.focus(); }
+    });
+  }
+
   // ---------- Copy email ----------
   const copyBtn = document.querySelector('[data-copy]');
   if (copyBtn) {

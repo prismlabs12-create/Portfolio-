@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Shivansh Bhatt | Analyst, Builder, Founder</title>
 <meta name="description" content="Shivansh Bhatt, analyst, builder and founder in the making. Analytics, applied AI, websites and apps." />
-<meta name="theme-color" content="#06140f" />
+<meta name="theme-color" content="#050806" />
 <meta name="author" content="Shivansh Bhatt" />
 
 <meta property="og:type" content="website" />
@@ -23,15 +23,18 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
 <canvas id="scene" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
 
 <nav class="nav" aria-label="Main">
   <div class="nav-inner">
     <a class="logo" href="#top">Shivansh<span>.</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <ul>
       <li><a class="link" href="#about">About</a></li>
       <li><a class="link" href="#certificates">Certificates</a></li>
@@ -42,159 +45,224 @@
   </div>
 </nav>
 
-<main>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Mobile">
+    <a href="#about">About</a>
+    <a href="#focus">Focus</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#projects">Projects</a>
+    <a href="#direction">Direction</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+
+<main id="main">
   <header id="top" class="hero">
     <div class="wrap">
-      <div class="panel">
-        <h1>
-          <span class="line"><span>Shivansh</span></span>
-          <span class="line"><span>Bhatt</span></span>
-        </h1>
-        <p class="role">Analyst, builder and founder in the making.</p>
-        <p class="lead">I turn numbers into decisions and build the websites and apps that carry them.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#certificates">View certificates</a>
-          <a class="btn btn-ghost" href="#contact">Get in touch</a>
-        </div>
+      <p class="index">Analyst, builder and founder in the making.</p>
+      <h1>
+        <span class="line"><span>Shivansh</span></span>
+        <span class="line"><span>Bhatt</span></span>
+      </h1>
+      <p class="position">Business. Technology. Ideas. Execution.</p>
+      <p class="lead">I turn numbers into decisions and build the websites and apps that carry them.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#certificates">View certificates</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        <a class="text-link" href="https://www.linkedin.com/in/shivansh-bhatt-23b320420" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
+      <ul class="facts">
+        <li><span>Certificates</span>02</li>
+        <li><span>Projects</span>02, both retired</li>
+        <li><span>Status</span>Learning and building</li>
+      </ul>
     </div>
   </header>
 
   <section id="about">
-    <div class="wrap">
-      <div class="panel about-grid reveal">
-        <div>
-          <span class="eyebrow">About</span>
-          <h2>Clear numbers. Honest stories.</h2>
-          <p class="lead">I work in analytics and generative AI, from exploring data and predicting risk to telling a decision-maker what to do next.</p>
-        </div>
-        <div class="chips">
-          <span class="chip">Data Analysis</span>
-          <span class="chip">Risk Profiling</span>
-          <span class="chip">Predictive Modelling</span>
-          <span class="chip">GenAI Workflows</span>
-          <span class="chip">Business Reporting</span>
-          <span class="chip">Web &amp; App Development</span>
-        </div>
+    <div class="wrap about">
+      <div class="reveal">
+        <p class="index">01 — About</p>
+        <h2>Clear numbers.<br />Honest stories.</h2>
+        <p class="lead">I work in analytics and generative AI, from exploring data and predicting risk to telling a decision-maker what to do next.</p>
       </div>
+      <ul class="tags reveal d1">
+        <li>Data analysis</li>
+        <li>Risk profiling</li>
+        <li>Predictive modelling</li>
+        <li>GenAI workflows</li>
+        <li>Business reporting</li>
+        <li>Web &amp; app development</li>
+      </ul>
     </div>
   </section>
 
   <section id="focus">
     <div class="wrap">
-      <div class="panel">
-        <div class="section-head reveal">
-          <span class="eyebrow">Focus</span>
-          <h2>Four areas.</h2>
-        </div>
-        <div class="focus-grid">
-          <article class="focus-card reveal">
-            <img src="assets/focus/analytics.svg" alt="" width="800" height="520" loading="lazy" />
+      <header class="section-head reveal">
+        <p class="index">02 — Focus</p>
+        <h2>Four areas.</h2>
+      </header>
+      <ol class="focus-list">
+        <li class="focus-row reveal">
+          <div class="focus-text">
+            <span class="num">01</span>
             <h3>Data Analytics</h3>
-          </article>
-          <article class="focus-card reveal d1">
-            <img src="assets/focus/predictive.svg" alt="" width="800" height="520" loading="lazy" />
+            <p>Cleaning, exploring and summarising data until the pattern is clear.</p>
+          </div>
+          <img src="assets/focus/analytics.svg" alt="" width="640" height="400" loading="lazy" />
+        </li>
+        <li class="focus-row reveal">
+          <div class="focus-text">
+            <span class="num">02</span>
             <h3>Predictive AI</h3>
-          </article>
-          <article class="focus-card reveal d2">
-            <img src="assets/focus/storytelling.svg" alt="" width="800" height="520" loading="lazy" />
+            <p>Forecasts and risk models, read with their limits in view.</p>
+          </div>
+          <img src="assets/focus/predictive.svg" alt="" width="640" height="400" loading="lazy" />
+        </li>
+        <li class="focus-row reveal">
+          <div class="focus-text">
+            <span class="num">03</span>
             <h3>Storytelling</h3>
-          </article>
-          <article class="focus-card reveal d3">
-            <img src="assets/focus/verification.svg" alt="" width="800" height="520" loading="lazy" />
+            <p>Turning findings into the next decision a person can make.</p>
+          </div>
+          <img src="assets/focus/storytelling.svg" alt="" width="640" height="400" loading="lazy" />
+        </li>
+        <li class="focus-row reveal">
+          <div class="focus-text">
+            <span class="num">04</span>
             <h3>Verification</h3>
-          </article>
-        </div>
-      </div>
+            <p>Checking numbers and sources before anyone acts on them.</p>
+          </div>
+          <img src="assets/focus/verification.svg" alt="" width="640" height="400" loading="lazy" />
+        </li>
+      </ol>
     </div>
   </section>
 
   <section id="certificates">
     <div class="wrap">
-      <div class="panel">
-        <div class="section-head reveal">
-          <span class="eyebrow">Certificates</span>
-          <h2>Issued by Forage.</h2>
-        </div>
-        <div class="cards">
-          <article class="card reveal">
-            <span class="tag">Job Simulation</span>
+      <header class="section-head reveal">
+        <p class="index">03 — Certificates</p>
+        <h2>Issued by Forage.</h2>
+      </header>
+      <ol class="rows">
+        <li class="row reveal">
+          <div class="row-side">
+            <span class="meta">Completed December 22, 2026</span>
+            <span class="tag">Job simulation</span>
+          </div>
+          <div class="row-main">
             <h3>GenAI Powered Data Analytics</h3>
-            <p class="meta">December 22, 2026</p>
+            <p>Practical tasks in exploratory data analysis, predicting delinquency with AI, and a business report on an AI-driven collections strategy.</p>
+            <ul class="tags tags-sm">
+              <li>Risk profiling</li>
+              <li>Predictive AI</li>
+              <li>Data storytelling</li>
+            </ul>
             <a class="view" href="assets/certificates/genai-data-analytics-forage.pdf" target="_blank" rel="noopener">View certificate ↗</a>
-          </article>
-          <article class="card reveal d1">
-            <span class="tag">Job Simulation</span>
+          </div>
+        </li>
+        <li class="row reveal">
+          <div class="row-side">
+            <span class="meta">Completed December 21, 2026</span>
+            <span class="tag">Job simulation</span>
+          </div>
+          <div class="row-main">
             <h3>Using AI in the Workplace</h3>
-            <p class="meta">December 21, 2026</p>
+            <p>Practical tasks in spotting where AI fits a job, working faster with it, and checking what it produces before delivering.</p>
+            <ul class="tags tags-sm">
+              <li>Recognising AI opportunities</li>
+              <li>Verifying output</li>
+            </ul>
             <a class="view" href="assets/certificates/ai-in-workplace-forage.pdf" target="_blank" rel="noopener">View certificate ↗</a>
-          </article>
-        </div>
-      </div>
+          </div>
+        </li>
+      </ol>
     </div>
   </section>
 
   <section id="projects">
     <div class="wrap">
-      <div class="panel">
-        <div class="section-head reveal">
-          <span class="eyebrow">Projects</span>
-          <h2>Built and retired.</h2>
-        </div>
-        <div class="cards">
-          <article class="card reveal">
-            <span class="tag">Retired</span>
+      <header class="section-head reveal">
+        <p class="index">04 — Projects</p>
+        <h2>Projects and status.</h2>
+      </header>
+      <ol class="rows rows-stacked">
+        <li class="row reveal">
+          <div class="row-side"><span class="tag">Retired</span></div>
+          <div class="row-main">
             <h3>SEIGE</h3>
-            <p class="meta">A football app for players</p>
-          </article>
-          <article class="card reveal d1">
-            <span class="tag">Retired</span>
+            <p>A football app for players.</p>
+          </div>
+        </li>
+        <li class="row reveal">
+          <div class="row-side"><span class="tag">Retired</span></div>
+          <div class="row-main">
             <h3>AI Exam Study App</h3>
-            <p class="meta">Study help for every exam</p>
-          </article>
-        </div>
-      </div>
+            <p>Study help for every exam.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="direction">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="index">05 — Direction</p>
+        <h2>Where I want to go.</h2>
+        <p class="lead">Fields I plan to explore and contribute to over time. These are interests, not achievements.</p>
+      </header>
+      <ul class="dir">
+        <li class="reveal">Technology and AI <span>Exploring</span></li>
+        <li class="reveal">Education <span>Exploring</span></li>
+        <li class="reveal">Healthcare <span>Exploring</span></li>
+        <li class="reveal">Robotics and engineering <span>Exploring</span></li>
+        <li class="reveal">Finance and business models <span>Exploring</span></li>
+        <li class="reveal">Environment and society <span>Exploring</span></li>
+        <li class="reveal">Entrepreneurship <span>Exploring</span></li>
+      </ul>
     </div>
   </section>
 
   <section id="skills">
     <div class="wrap">
-      <div class="panel">
-        <div class="section-head reveal">
-          <span class="eyebrow">Skills</span>
-          <h2>What I bring.</h2>
+      <header class="section-head reveal">
+        <p class="index">06 — Skills</p>
+        <h2>What I bring.</h2>
+      </header>
+      <div class="skill-cols">
+        <div class="skill-col reveal">
+          <h3>Technology</h3>
+          <ul>
+            <li>Python</li>
+            <li>Generative AI</li>
+            <li>AI tools</li>
+            <li>AI-assisted development</li>
+            <li>Web prototyping</li>
+          </ul>
         </div>
-        <div class="skill-groups">
-          <div class="skill-group reveal">
-            <h3>Technology</h3>
-            <ul class="skill-list">
-              <li>Python</li>
-              <li>Generative AI</li>
-              <li>AI Tools</li>
-              <li>AI-assisted Development</li>
-              <li>Web Prototyping</li>
-            </ul>
-          </div>
-          <div class="skill-group reveal d1">
-            <h3>Business</h3>
-            <ul class="skill-list">
-              <li>Entrepreneurship</li>
-              <li>Sales &amp; Outreach</li>
-              <li>Cold Calling</li>
-              <li>Business Development</li>
-              <li>Business Research</li>
-            </ul>
-          </div>
-          <div class="skill-group reveal d2">
-            <h3>Professional</h3>
-            <ul class="skill-list">
-              <li>Critical Thinking</li>
-              <li>Problem Identification</li>
-              <li>Financial Literacy</li>
-              <li>Communication</li>
-              <li>Self-Learning</li>
-            </ul>
-          </div>
+        <div class="skill-col reveal d1">
+          <h3>Business</h3>
+          <ul>
+            <li>Entrepreneurship</li>
+            <li>Sales &amp; outreach</li>
+            <li>Cold calling</li>
+            <li>Business development</li>
+            <li>Business research</li>
+          </ul>
+        </div>
+        <div class="skill-col reveal d2">
+          <h3>Professional</h3>
+          <ul>
+            <li>Critical thinking</li>
+            <li>Problem identification</li>
+            <li>Financial literacy</li>
+            <li>Communication</li>
+            <li>Self-learning</li>
+          </ul>
         </div>
       </div>
     </div>
@@ -202,29 +270,33 @@
 
   <section id="contact">
     <div class="wrap">
-      <div class="panel">
-        <div class="section-head reveal">
-          <span class="eyebrow">Contact</span>
-          <h2>Let's talk this week.</h2>
-          <p class="lead">Message me today and I'll reply as soon as I see it.</p>
-        </div>
-        <div class="contact-grid">
-          <div class="contact-card reveal">
-            <span class="label">Email</span>
-            <span class="value">bhattshivansh2789@gmail.com</span>
+      <header class="section-head reveal">
+        <p class="index">07 — Contact</p>
+        <h2>Let's talk.</h2>
+        <p class="lead">Email is the fastest way to reach me.</p>
+      </header>
+      <div class="contact-grid">
+        <div class="contact-col reveal">
+          <span class="label">Email</span>
+          <span class="value">bhattshivansh2789@gmail.com</span>
+          <div class="contact-actions">
             <a class="btn btn-primary" href="mailto:bhattshivansh2789@gmail.com">Send an email</a>
             <button class="btn btn-ghost" type="button" data-copy="bhattshivansh2789@gmail.com">Copy email</button>
           </div>
-          <div class="contact-card reveal d1">
-            <span class="label">Instagram · @shivanshbhatt12</span>
-            <div class="qr" data-tilt>
-              <img src="assets/instagram-qr.jpg" alt="Instagram QR code for @shivanshbhatt12" width="200" height="200" loading="lazy" />
-            </div>
+        </div>
+        <div class="contact-col reveal d1">
+          <span class="label">Instagram · @shivanshbhatt12</span>
+          <div class="qr" data-tilt>
+            <img src="assets/instagram-qr.jpg" alt="Instagram QR code for @shivanshbhatt12" width="200" height="200" loading="lazy" />
+          </div>
+          <div class="contact-actions">
             <a class="btn btn-ghost" href="https://www.instagram.com/shivanshbhatt12?hvrq=MzI2dmUxZWp5NXd4" target="_blank" rel="noopener">Open Instagram</a>
           </div>
-          <div class="contact-card reveal d2">
-            <span class="label">LinkedIn</span>
-            <span class="value">Shivansh Bhatt</span>
+        </div>
+        <div class="contact-col reveal d2">
+          <span class="label">LinkedIn</span>
+          <span class="value">Shivansh Bhatt</span>
+          <div class="contact-actions">
             <a class="btn btn-ghost" href="https://www.linkedin.com/in/shivansh-bhatt-23b320420" target="_blank" rel="noopener">View LinkedIn</a>
           </div>
         </div>
