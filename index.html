@@ -3,209 +3,30 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Shivansh Bhatt — Portfolio</title>
-<meta name="description" content="Shivansh Bhatt: data analytics, applied AI, websites and apps. Certified through Forage job simulations." />
-<meta name="theme-color" content="#0c1a16" />
-<style>
-  :root {
-    --bg: #0c1a16;
-    --bg-2: #132a22;
-    --ink: #f6f1e3;
-    --muted: #b8c7b5;
-    --line: rgba(246,241,227,0.12);
-    --accent: #f4a261;
-    --accent-2: #5fd3a6;
-    --leaf: #9bd770;
-    --sky: #7fc8f8;
-    --glow: rgba(244,162,97,0.28);
-    --radius: 18px;
-    --ease: cubic-bezier(.2,.7,.1,1);
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
-    background: var(--bg);
-    color: var(--ink);
-    line-height: 1.6;
-    overflow-x: hidden;
-    -webkit-font-smoothing: antialiased;
-  }
-  body::before {
-    content: "";
-    position: fixed; inset: 0;
-    background-image: radial-gradient(rgba(246,241,227,0.05) 1px, transparent 1px);
-    background-size: 26px 26px;
-    pointer-events: none;
-    z-index: 0;
-  }
-  .aurora {
-    position: fixed; width: 60vmax; height: 60vmax; border-radius: 50%;
-    filter: blur(110px); opacity: .25; z-index: 0; pointer-events: none;
-    animation: drift 22s ease-in-out infinite alternate;
-  }
-  .aurora.a { background: var(--sky); top: -20vmax; left: -15vmax; }
-  .aurora.b { background: var(--leaf); bottom: -25vmax; right: -15vmax; animation-duration: 28s; }
-  @keyframes drift {
-    0%   { transform: translate(0,0) scale(1); }
-    100% { transform: translate(8vw,6vh) scale(1.15); }
-  }
-  .cursor-glow {
-    position: fixed; width: 360px; height: 360px; border-radius: 50%;
-    background: radial-gradient(circle, var(--glow), transparent 65%);
-    transform: translate(-50%,-50%); pointer-events: none; z-index: 1;
-    transition: opacity .4s; opacity: 0;
-  }
-  @media (hover: none) { .cursor-glow { display: none; } }
+<title>Shivansh Bhatt | Analyst, Builder, Founder</title>
+<meta name="description" content="Shivansh Bhatt, analyst, builder and founder in the making. Analytics, applied AI, websites and apps, with Forage-verified work." />
+<meta name="theme-color" content="#06140f" />
+<meta name="author" content="Shivansh Bhatt" />
 
-  .wrap { position: relative; z-index: 2; max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Shivansh Bhatt" />
+<meta property="og:title" content="Shivansh Bhatt | Analyst, Builder, Founder" />
+<meta property="og:description" content="Analytics, applied AI, websites and apps. Forage-verified work and a clear path to building my own company." />
+<meta property="og:url" content="https://prismlabs12-create.github.io/Portfolio-/" />
+<meta property="og:image" content="https://prismlabs12-create.github.io/Portfolio-/assets/preview.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Shivansh Bhatt | Analyst, Builder, Founder" />
+<meta name="twitter:description" content="Analytics, applied AI, websites and apps. Forage-verified work." />
+<meta name="twitter:image" content="https://prismlabs12-create.github.io/Portfolio-/assets/preview.png" />
 
-  nav {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 50;
-    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-    background: rgba(12,26,22,0.6);
-    border-bottom: 1px solid var(--line);
-    transform: translateY(-100%); animation: slideDown .8s var(--ease) .2s forwards;
-  }
-  @keyframes slideDown { to { transform: translateY(0); } }
-  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
-  .logo { font-weight: 700; letter-spacing: .02em; color: var(--ink); text-decoration: none; }
-  .logo span { color: var(--accent); }
-  nav ul { display: flex; gap: 28px; list-style: none; }
-  nav a.link { color: var(--muted); text-decoration: none; font-size: .92rem; transition: color .25s; }
-  nav a.link:hover { color: var(--ink); }
-
-  section { padding: 110px 0; position: relative; }
-  .eyebrow {
-    display: inline-block; font-size: .78rem; text-transform: uppercase; letter-spacing: .18em;
-    color: var(--accent); margin-bottom: 14px;
-  }
-  h1, h2, h3 { line-height: 1.12; letter-spacing: -0.02em; }
-  h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 18px; }
-  p.lead { color: var(--muted); font-size: 1.08rem; max-width: 640px; }
-
-  .hero { min-height: 100vh; display: flex; align-items: center; padding-top: 90px; }
-  .hero h1 { font-size: clamp(3rem, 8vw, 6.2rem); font-weight: 800; }
-  .hero h1 .line { display: block; overflow: hidden; }
-  .hero h1 .line > span {
-    display: inline-block; transform: translateY(110%);
-    animation: rise 1s var(--ease) forwards;
-  }
-  .hero h1 .line:nth-child(2) > span { animation-delay: .12s; }
-  .hero h1 .line:nth-child(3) > span { animation-delay: .24s; }
-  @keyframes rise { to { transform: translateY(0); } }
-  .gradient-text {
-    background: linear-gradient(100deg, var(--accent), var(--leaf) 55%, var(--accent-2));
-    background-size: 200% auto;
-    -webkit-background-clip: text; background-clip: text; color: transparent;
-    animation: shine 6s linear infinite;
-  }
-  @keyframes shine { to { background-position: 200% center; } }
-  .hero .sub { margin-top: 28px; opacity: 0; animation: fadeUp 1s var(--ease) .5s forwards; }
-  .hero .actions { margin-top: 36px; display: flex; gap: 14px; flex-wrap: wrap; opacity: 0; animation: fadeUp 1s var(--ease) .7s forwards; }
-  @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
-
-  .btn {
-    display: inline-flex; align-items: center; gap: 10px;
-    padding: 14px 24px; border-radius: 999px; font-weight: 600; font-size: .95rem;
-    text-decoration: none; transition: transform .3s var(--ease), box-shadow .3s, background .3s;
-  }
-  .btn-primary { background: var(--ink); color: var(--bg); }
-  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 30px -10px var(--glow); }
-  .btn-ghost { border: 1px solid var(--line); color: var(--ink); }
-  .btn-ghost:hover { border-color: var(--accent); transform: translateY(-2px); }
-
-  .scroll-cue {
-    position: absolute; bottom: 36px; left: 50%; transform: translateX(-50%);
-    width: 22px; height: 36px; border: 1.5px solid var(--muted); border-radius: 12px;
-  }
-  .scroll-cue::after {
-    content: ""; position: absolute; left: 50%; top: 7px; width: 3px; height: 7px; border-radius: 2px;
-    background: var(--accent); transform: translateX(-50%); animation: wheel 1.8s var(--ease) infinite;
-  }
-  @keyframes wheel { 0% { opacity: 0; top: 6px; } 40% { opacity: 1; } 100% { opacity: 0; top: 18px; } }
-
-  .reveal { opacity: 0; transform: translateY(40px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
-  .reveal.in { opacity: 1; transform: none; }
-  .reveal.d1 { transition-delay: .1s; }
-  .reveal.d2 { transition-delay: .2s; }
-  .reveal.d3 { transition-delay: .3s; }
-
-  .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 60px; align-items: start; }
-  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-  .chip {
-    padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px;
-    font-size: .88rem; color: var(--muted); background: rgba(255,255,255,0.03);
-    transition: border-color .3s, color .3s, transform .3s var(--ease);
-  }
-  .chip:hover { border-color: var(--accent-2); color: var(--ink); transform: translateY(-3px); }
-
-  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 56px; }
-  .card {
-    position: relative; overflow: hidden; border-radius: var(--radius);
-    background: var(--bg-2); border: 1px solid var(--line); padding: 36px;
-    transition: transform .5s var(--ease), border-color .4s;
-    display: flex; flex-direction: column; gap: 14px;
-  }
-  .card::before {
-    content: ""; position: absolute; inset: 0; opacity: 0; transition: opacity .5s;
-    background: radial-gradient(500px circle at var(--mx,50%) var(--my,0%), var(--glow), transparent 40%);
-  }
-  .card:hover { transform: translateY(-6px); border-color: rgba(244,162,97,0.45); }
-  .card:hover::before { opacity: 1; }
-  .card > * { position: relative; }
-  .card .tag { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-2); }
-  .card h3 { font-size: 1.45rem; }
-  .card .meta { color: var(--muted); font-size: .9rem; }
-  .card p { color: var(--muted); font-size: .98rem; }
-  .card ul { list-style: none; color: var(--muted); font-size: .95rem; display: grid; gap: 8px; margin-top: 4px; }
-  .card ul li::before { content: "→ "; color: var(--accent); }
-  .card .foot { margin-top: auto; padding-top: 12px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-  .card .verify { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .74rem; color: var(--muted); word-break: break-all; }
-  .card .view {
-    color: var(--ink); text-decoration: none; font-weight: 600; font-size: .92rem;
-    border-bottom: 1px solid var(--accent); padding-bottom: 2px; transition: color .25s;
-  }
-  .card .view:hover { color: var(--accent); }
-
-  .timeline { margin-top: 56px; position: relative; padding-left: 28px; }
-  .timeline::before {
-    content: ""; position: absolute; left: 6px; top: 0; bottom: 0; width: 2px;
-    background: linear-gradient(var(--accent), var(--accent-2)); transform-origin: top;
-    transform: scaleY(0); transition: transform 1.6s var(--ease);
-  }
-  .timeline.in::before { transform: scaleY(1); }
-  .tl-item { position: relative; padding: 0 0 40px 10px; }
-  .tl-item::before {
-    content: ""; position: absolute; left: -28px; top: 6px; width: 14px; height: 14px; border-radius: 50%;
-    background: var(--bg); border: 2px solid var(--accent);
-    box-shadow: 0 0 0 6px rgba(244,162,97,0.14);
-  }
-  .tl-item .date { font-size: .82rem; color: var(--accent-2); letter-spacing: .08em; text-transform: uppercase; }
-  .tl-item h4 { font-size: 1.2rem; margin: 6px 0; }
-  .tl-item p { color: var(--muted); font-size: .95rem; max-width: 620px; }
-
-  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: .85rem; position: relative; z-index: 2; }
-  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
-
-  @media (max-width: 880px) {
-    .about-grid, .cards { grid-template-columns: 1fr; }
-    nav ul { display: none; }
-    section { padding: 80px 0; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation: none !important; transition: none !important; }
-    .reveal { opacity: 1; transform: none; }
-    .hero h1 .line > span { transform: none; }
-    .hero .sub, .hero .actions { opacity: 1; transform: none; }
-    .timeline::before { transform: scaleY(1); }
-  }
-</style>
-<link rel="stylesheet" href="assets/motion.css" />
-<link rel="stylesheet" href="assets/sections.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <filter id="venom-goo">
     <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="blur" />
@@ -215,12 +36,9 @@
 </svg>
 
 <canvas id="scene" aria-hidden="true"></canvas>
-<div class="aurora a"></div>
-<div class="aurora b"></div>
-<div class="cursor-glow" id="glow"></div>
 
-<nav>
-  <div class="wrap">
+<nav class="nav" aria-label="Main">
+  <div class="nav-inner">
     <a class="logo" href="#top">Shivansh<span>.</span></a>
     <ul>
       <li><a class="link" href="#about">About</a></li>
@@ -228,270 +46,277 @@
       <li><a class="link" href="#projects">Projects</a></li>
       <li><a class="link" href="#skills">Skills</a></li>
       <li><a class="link" href="#journey">Journey</a></li>
-      <li><a class="link" href="#fun">Fun</a></li>
       <li><a class="link" href="#contact">Contact</a></li>
     </ul>
   </div>
 </nav>
 
-<header id="top" class="hero" data-scene="space">
-  <div class="wrap" style="width:100%">
-    <span class="eyebrow">Portfolio · Data &amp; AI</span>
-    <h1>
-      <span class="line"><span>Shivansh</span></span>
-      <span class="line"><span>Bhatt</span></span>
-      <span class="line"><span class="gradient-text">Data × AI.</span></span>
-    </h1>
-    <p class="lead sub">Analytics, risk profiling and AI-driven decision making, plus websites and apps I've built. Verified work from Forage job simulations.</p>
-    <div class="actions">
-      <a class="venom" href="#certificates">
-        <span class="goo"><i></i><i></i><i></i></span>
-        <span>View certificates</span>
-        <span class="arrow">→</span>
-      </a>
-      <a class="btn btn-ghost" href="#contact">Get in touch</a>
-    </div>
-  </div>
-  <div class="scroll-cue"></div>
-</header>
-
-<section id="about" data-scene="pond">
-  <div class="wrap about-grid">
-    <div class="reveal">
-      <span class="eyebrow">About</span>
-      <h2>Thinking in data, acting with AI.</h2>
-      <p class="lead">I work at the intersection of analytics and generative AI. My recent practical training covered exploratory data analysis, risk profiling, delinquency prediction, and turning findings into clear business stories that a decision-maker can act on.</p>
-      <p class="lead" style="margin-top:16px">I also build websites and apps, and I have hands-on experience with cold calling, so I can talk to customers as well as build for them.</p>
-    </div>
-    <div class="reveal d2">
-      <div class="chips">
-        <span class="chip">Exploratory Data Analysis</span>
-        <span class="chip">Risk Profiling</span>
-        <span class="chip">Predictive Modelling</span>
-        <span class="chip">GenAI Workflows</span>
-        <span class="chip">Data Storytelling</span>
-        <span class="chip">Collections Strategy</span>
-        <span class="chip">AI Output Verification</span>
-        <span class="chip">Business Reporting</span>
-        <span class="chip">Cold Calling</span>
-        <span class="chip">Website Development</span>
-        <span class="chip">App Development</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="showcase" data-scene="aurora">
-  <h2 class="sr-only">Showcase</h2>
-  <div class="wrap">
-    <div class="accordion reveal d1" data-accordion>
-      <div class="acc-panel" style="--img: linear-gradient(135deg,#1f5c4a,#0c2a22);">
-        <span class="acc-vertical">Data Analytics</span>
-        <div class="acc-label"><h4>Data Analytics</h4><p>Exploring datasets and profiling risk before building anything.</p></div>
-      </div>
-      <div class="acc-panel" style="--img: linear-gradient(135deg,#2a6f8f,#0d2b3a);">
-        <span class="acc-vertical">Predictive AI</span>
-        <div class="acc-label"><h4>Predictive AI</h4><p>Predicting delinquency and turning models into decisions.</p></div>
-      </div>
-      <div class="acc-panel" style="--img: linear-gradient(135deg,#8a5a2b,#2b1a0c);">
-        <span class="acc-vertical">Storytelling</span>
-        <div class="acc-label"><h4>Business Storytelling</h4><p>Reports and collections strategies that a leader can act on.</p></div>
-      </div>
-      <div class="acc-panel" style="--img: linear-gradient(135deg,#5b7a2a,#1c2a0c);">
-        <span class="acc-vertical">Verification</span>
-        <div class="acc-label"><h4>Verified Output</h4><p>Checking AI-assisted work before it leaves the desk.</p></div>
-      </div>
-    </div>
-
-    <div class="portrait-wrap reveal d2" data-particle-portrait data-src="assets/portrait.jpg" style="margin-top:90px">
-      <canvas></canvas>
-      <span class="portrait-caption">Hover to disturb</span>
-    </div>
-  </div>
-</section>
-
-<section id="certificates" data-scene="aurora">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Certificates</span>
-      <h2>Completed, verified, and listed.</h2>
-      <p class="lead">Each credential below is issued by Forage and can be checked against its verification code.</p>
-    </div>
-
-    <div class="cards">
-      <article class="card reveal">
-        <span class="tag">Forage · Job Simulation</span>
-        <h3>GenAI Powered Data Analytics</h3>
-        <div class="meta">Completed December 22, 2026 · Program partner: Tata</div>
-        <ul>
-          <li>Exploratory data analysis and risk profiling</li>
-          <li>Predicting delinquency with AI</li>
-          <li>Business report and data storytelling for collections strategy</li>
-          <li>Implementing an AI-driven collections strategy</li>
-        </ul>
-        <div class="foot">
-          <span class="verify">Enrolment code 6b29286118e6e04453fe10b4</span>
-          <a class="view" href="assets/certificates/genai-data-analytics-forage.pdf" target="_blank" rel="noopener">View PDF ↗</a>
+<main>
+  <header id="top" class="hero">
+    <div class="wrap">
+      <div class="glass">
+        <h1>
+          <span class="line"><span>Shivansh</span></span>
+          <span class="line"><span>Bhatt</span></span>
+        </h1>
+        <p class="role">Analyst, builder and founder in the making.</p>
+        <p class="lead">I turn raw numbers into decisions, and I build websites and apps people actually use. My analytics work is verified through Forage job simulations.</p>
+        <div class="actions">
+          <a class="venom" href="#certificates">
+            <span class="goo" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>View certificates</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
         </div>
-      </article>
+      </div>
+    </div>
+  </header>
 
-      <article class="card reveal d2">
-        <span class="tag">Forage Academy · Job Simulation</span>
-        <h3>Using AI in the Workplace</h3>
-        <div class="meta">Completed December 21, 2026 · Issued by Forage</div>
-        <ul>
-          <li>Recognizing AI opportunities</li>
-          <li>Working smarter with AI</li>
-          <li>Verifying the output</li>
-          <li>Delivering with confidence</li>
-        </ul>
-        <div class="foot">
-          <span class="verify">Enrolment code 6b28a0a418e6e04453e32a91</span>
-          <a class="view" href="assets/certificates/ai-in-workplace-forage.pdf" target="_blank" rel="noopener">View PDF ↗</a>
+  <section id="about">
+    <div class="wrap">
+      <div class="glass about-grid">
+        <div class="reveal">
+          <span class="eyebrow">About</span>
+          <h2>Thinking in data, acting with AI.</h2>
+          <p class="lead">I work at the intersection of analytics and generative AI. My recent practical training covered exploratory data analysis, risk profiling, delinquency prediction, and turning findings into clear business stories that a decision-maker can act on.</p>
+          <p class="lead">I also build websites and apps, and I have hands-on experience with cold calling, so I can talk to customers as well as build for them.</p>
+          <p class="pull">Clear numbers, honest stories, and work that can be checked.</p>
         </div>
-      </article>
+        <div class="reveal d2">
+          <div class="chips">
+            <span class="chip">Exploratory Data Analysis</span>
+            <span class="chip">Risk Profiling</span>
+            <span class="chip">Predictive Modelling</span>
+            <span class="chip">GenAI Workflows</span>
+            <span class="chip">Data Storytelling</span>
+            <span class="chip">Collections Strategy</span>
+            <span class="chip">AI Output Verification</span>
+            <span class="chip">Business Reporting</span>
+            <span class="chip">Cold Calling</span>
+            <span class="chip">Website Development</span>
+            <span class="chip">App Development</span>
+          </div>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="projects" data-scene="pond">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Projects</span>
-      <h2>Things I've built.</h2>
-      <p class="lead">Apps I built and later retired so I could rebuild them properly.</p>
+  <section id="showcase">
+    <div class="wrap">
+      <div class="glass">
+        <div class="reveal">
+          <span class="eyebrow">Focus</span>
+          <h2>Four areas I work in.</h2>
+          <p class="lead">Open a panel to see what each one covers.</p>
+        </div>
+        <div class="accordion reveal d1" data-accordion>
+          <div class="acc-panel" style="--img: linear-gradient(135deg,#2a8a68,#0b2e23);">
+            <span class="acc-vertical">Data Analytics</span>
+            <div class="acc-label"><h4>Data Analytics</h4><p>Exploring datasets and profiling risk before building anything.</p></div>
+          </div>
+          <div class="acc-panel" style="--img: linear-gradient(135deg,#3b9d9a,#0c3233);">
+            <span class="acc-vertical">Predictive AI</span>
+            <div class="acc-label"><h4>Predictive AI</h4><p>Predicting delinquency and turning models into decisions.</p></div>
+          </div>
+          <div class="acc-panel" style="--img: linear-gradient(135deg,#5cb88a,#143d2c);">
+            <span class="acc-vertical">Storytelling</span>
+            <div class="acc-label"><h4>Business Storytelling</h4><p>Reports and collections strategies that a leader can act on.</p></div>
+          </div>
+          <div class="acc-panel" style="--img: linear-gradient(135deg,#8fd7b4,#1e5a45);">
+            <span class="acc-vertical">Verification</span>
+            <div class="acc-label"><h4>Verified Output</h4><p>Checking AI-assisted work before it leaves the desk.</p></div>
+          </div>
+        </div>
+        <div class="portrait reveal d2" data-particle-portrait data-src="assets/portrait.jpg">
+          <canvas aria-label="Interactive portrait made of particles"></canvas>
+          <span class="portrait-caption">Hover, hold or swipe to disturb</span>
+        </div>
+      </div>
     </div>
-    <div class="cards">
-      <article class="card reveal">
-        <span class="tag">App · Retired</span>
-        <h3>Sage</h3>
-        <div class="meta">Built for football players</div>
-        <p>A mobile-style app designed for football players.</p>
-      </article>
-      <article class="card reveal d1">
-        <span class="tag">AI · Retired</span>
-        <h3>AI Exam Study App</h3>
-        <div class="meta">Built for students</div>
-        <p>An AI study assistant to help students prepare for every exam.</p>
-      </article>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section id="skills" data-scene="aurora">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Skills</span>
-      <h2>What I bring to a team.</h2>
-      <p class="lead">Technology, business and the way I think and work.</p>
-    </div>
-    <div class="skill-groups">
-      <div class="skill-group reveal">
-        <h3>Technology &amp; Development</h3>
-        <ul class="skill-list">
-          <li>Python Programming</li>
-          <li>Generative AI</li>
-          <li>AI Tools &amp; Applications</li>
-          <li>AI-assisted Development</li>
-          <li>Web Application Prototyping</li>
-        </ul>
-      </div>
-      <div class="skill-group reveal d1">
-        <h3>Business &amp; Entrepreneurship</h3>
-        <ul class="skill-list">
-          <li>Entrepreneurship</li>
-          <li>Sales &amp; Customer Outreach</li>
-          <li>Cold Calling</li>
-          <li>Business Development</li>
-          <li>Customer Communication</li>
-          <li>Business Research</li>
-          <li>Idea Generation</li>
-        </ul>
-      </div>
-      <div class="skill-group reveal d2">
-        <h3>Analytical &amp; Professional</h3>
-        <ul class="skill-list">
-          <li>Research &amp; Independent Learning</li>
-          <li>Critical Thinking</li>
-          <li>Problem Identification</li>
-          <li>Creative Thinking</li>
-          <li>Adaptability</li>
-          <li>Financial Literacy</li>
-          <li>Communication</li>
-          <li>Self-Learning</li>
-        </ul>
+  <section id="certificates">
+    <div class="wrap">
+      <div class="glass">
+        <div class="reveal">
+          <span class="eyebrow">Certificates</span>
+          <h2>Completed, verified, and listed.</h2>
+          <p class="lead">Each credential below is issued by Forage and can be checked against its verification code.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <span class="tag">Forage · Job Simulation</span>
+            <h3>GenAI Powered Data Analytics</h3>
+            <div class="meta">Completed December 22, 2026 · Program partner: Tata</div>
+            <ul>
+              <li>Exploratory data analysis and risk profiling</li>
+              <li>Predicting delinquency with AI</li>
+              <li>Business report and data storytelling for collections strategy</li>
+              <li>Implementing an AI-driven collections strategy</li>
+            </ul>
+            <div class="foot">
+              <span class="verify">Enrolment code 6b29286118e6e04453fe10b4</span>
+              <a class="view" href="assets/certificates/genai-data-analytics-forage.pdf" target="_blank" rel="noopener">View PDF ↗</a>
+            </div>
+          </article>
+          <article class="card reveal d2">
+            <span class="tag">Forage Academy · Job Simulation</span>
+            <h3>Using AI in the Workplace</h3>
+            <div class="meta">Completed December 21, 2026 · Issued by Forage</div>
+            <ul>
+              <li>Recognizing AI opportunities</li>
+              <li>Working smarter with AI</li>
+              <li>Verifying the output</li>
+              <li>Delivering with confidence</li>
+            </ul>
+            <div class="foot">
+              <span class="verify">Enrolment code 6b28a0a418e6e04453e32a91</span>
+              <a class="view" href="assets/certificates/ai-in-workplace-forage.pdf" target="_blank" rel="noopener">View PDF ↗</a>
+            </div>
+          </article>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="journey" data-scene="space">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Journey</span>
-      <h2>Recent milestones.</h2>
-    </div>
-    <div class="timeline" id="timeline">
-      <div class="tl-item reveal">
-        <div class="date">December 21, 2026</div>
-        <h4>Completed Using AI in the Workplace</h4>
-        <p>Forage job simulation covering AI opportunities, productive workflows and output verification.</p>
+  <section id="projects">
+    <div class="wrap">
+      <div class="glass">
+        <div class="reveal">
+          <span class="eyebrow">Projects</span>
+          <h2>Things I've built.</h2>
+          <p class="lead">Apps I built and later retired so I could rebuild them properly.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <span class="tag">App · Retired</span>
+            <h3>SEIGE</h3>
+            <div class="meta">Built for football players</div>
+            <p>A mobile-style app designed for football players.</p>
+          </article>
+          <article class="card reveal d1">
+            <span class="tag">AI · Retired</span>
+            <h3>AI Exam Study App</h3>
+            <div class="meta">Built for students</div>
+            <p>An AI study assistant to help students prepare for every exam.</p>
+          </article>
+        </div>
       </div>
-      <div class="tl-item reveal d1">
-        <div class="date">December 22, 2026</div>
-        <h4>Completed GenAI Powered Data Analytics</h4>
-        <p>Forage job simulation in risk profiling, delinquency prediction and AI-driven collections strategy.</p>
-      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="fun" data-scene="constellation">
-  <div class="wrap">
-    <div class="reveal">
-      <p class="fun-kicker">Can we be friends?</p>
-      <h2 class="fun-title">Yes. Here's what I'm into.</h2>
-      <p class="lead">Outside of work, I read, tinker and follow ideas wherever they lead. If any of these sound like you, we'll get along.</p>
+  <section id="skills">
+    <div class="wrap">
+      <div class="glass">
+        <div class="reveal">
+          <span class="eyebrow">Skills</span>
+          <h2>What I bring to a team.</h2>
+          <p class="lead">Technology, business, and the way I think and work.</p>
+        </div>
+        <div class="skill-groups">
+          <div class="skill-group reveal">
+            <h3>Technology &amp; Development</h3>
+            <ul class="skill-list">
+              <li>Python Programming</li>
+              <li>Generative AI</li>
+              <li>AI Tools &amp; Applications</li>
+              <li>AI-assisted Development</li>
+              <li>Web Application Prototyping</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal d1">
+            <h3>Business &amp; Entrepreneurship</h3>
+            <ul class="skill-list">
+              <li>Entrepreneurship</li>
+              <li>Sales &amp; Customer Outreach</li>
+              <li>Cold Calling</li>
+              <li>Business Development</li>
+              <li>Customer Communication</li>
+              <li>Business Research</li>
+              <li>Idea Generation</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal d2">
+            <h3>Analytical &amp; Professional</h3>
+            <ul class="skill-list">
+              <li>Research &amp; Independent Learning</li>
+              <li>Critical Thinking</li>
+              <li>Problem Identification</li>
+              <li>Creative Thinking</li>
+              <li>Adaptability</li>
+              <li>Financial Literacy</li>
+              <li>Communication</li>
+              <li>Self-Learning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="fun-grid">
-      <div class="fun-card reveal"><span class="dot"></span><h4>Startups</h4><p>Turning rough ideas into products people actually want to use.</p></div>
-      <div class="fun-card reveal d1"><span class="dot"></span><h4>Entrepreneurship</h4><p>Long-term, I want to build and own my own company.</p></div>
-      <div class="fun-card reveal d2"><span class="dot"></span><h4>Knowledge</h4><p>Reading widely and learning things properly, from first principles.</p></div>
-      <div class="fun-card reveal"><span class="dot"></span><h4>Physics</h4><p>How the universe moves, from planets to particles.</p></div>
-      <div class="fun-card reveal d1"><span class="dot"></span><h4>Chemistry</h4><p>How matter reacts and why. Good for asking "what happens if?"</p></div>
-      <div class="fun-card reveal d2"><span class="dot"></span><h4>Finance</h4><p>How money moves, how businesses are valued, and how risk is priced.</p></div>
-      <div class="fun-card reveal"><span class="dot"></span><h4>Robotics</h4><p>Machines that sense, decide and act in the real world.</p></div>
-      <div class="fun-card reveal d1"><span class="dot"></span><h4>Engineering</h4><p>Designing things that work reliably outside the lab.</p></div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section id="contact" class="contact" data-scene="constellation" style="text-align:center">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Contact</span>
-      <h2>Let's build something <span class="gradient-text">useful.</span></h2>
-      <p class="lead" style="margin:18px auto 0">Open to conversations about data analytics, applied AI, websites, apps and collections strategy.</p>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-card reveal">
-        <span class="label">Email</span>
-        <span class="value">bhattshivansh2789@gmail.com</span>
-        <a class="btn btn-primary" href="mailto:bhattshivansh2789@gmail.com">Send an email</a>
-      </div>
-      <div class="contact-card reveal d1">
-        <span class="label">Instagram · @shivanshbhatt12</span>
-        <img src="assets/instagram-qr.jpg" alt="Instagram QR code for @shivanshbhatt12" />
-        <a class="btn btn-ghost" href="https://www.instagram.com/shivanshbhatt12?hvrq=MzI2dmUxZWp5NXd4" target="_blank" rel="noopener">Open Instagram</a>
-      </div>
-      <div class="contact-card reveal d2">
-        <span class="label">LinkedIn</span>
-        <span class="value">Shivansh Bhatt</span>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/shivansh-bhatt-23b320420" target="_blank" rel="noopener">Open LinkedIn</a>
+  <section id="journey">
+    <div class="wrap">
+      <div class="glass">
+        <div class="reveal">
+          <span class="eyebrow">Journey</span>
+          <h2>Recent milestones.</h2>
+        </div>
+        <div class="milestones">
+          <div class="milestone reveal">
+            <div class="date">December 21, 2026</div>
+            <h4>Completed Using AI in the Workplace</h4>
+            <p>Forage job simulation covering AI opportunities, productive workflows and output verification.</p>
+          </div>
+          <div class="milestone reveal d1">
+            <div class="date">December 22, 2026</div>
+            <h4>Completed GenAI Powered Data Analytics</h4>
+            <p>Forage job simulation in risk profiling, delinquency prediction and AI-driven collections strategy.</p>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="glass">
+        <div class="reveal">
+          <span class="eyebrow">Contact</span>
+          <h2>Let's talk this week.</h2>
+          <p class="lead">Open to analytics projects, AI workflows, and websites or apps. Message me today and I'll reply as soon as I see it.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>
+            </span>
+            <span class="label">Email</span>
+            <span class="value">bhattshivansh2789@gmail.com</span>
+            <a class="btn btn-primary" href="mailto:bhattshivansh2789@gmail.com">Send an email</a>
+            <button class="btn btn-ghost" type="button" data-copy="bhattshivansh2789@gmail.com">Copy email</button>
+          </div>
+          <div class="contact-card reveal d1">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg>
+            </span>
+            <span class="label">Instagram · @shivanshbhatt12</span>
+            <img src="assets/instagram-qr.jpg" alt="Instagram QR code for @shivanshbhatt12" width="200" height="200" loading="lazy" />
+            <a class="btn btn-ghost" href="https://www.instagram.com/shivanshbhatt12?hvrq=MzI2dmUxZWp5NXd4" target="_blank" rel="noopener">Open Instagram</a>
+          </div>
+          <div class="contact-card reveal d2">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4z"/></svg>
+            </span>
+            <span class="label">LinkedIn</span>
+            <span class="value">Shivansh Bhatt</span>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/shivansh-bhatt-23b320420" target="_blank" rel="noopener">View LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
 
 <footer>
   <div class="wrap">
@@ -500,45 +325,6 @@
   </div>
 </footer>
 
-<script>
-  // Scroll reveal
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (e.isIntersecting) {
-        e.target.classList.add('in');
-        io.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.15 });
-  document.querySelectorAll('.reveal, #timeline').forEach((el) => io.observe(el));
-
-  // Timeline line draws when in view
-  const tl = document.getElementById('timeline');
-  const tlObs = new IntersectionObserver((entries) => {
-    entries.forEach((e) => { if (e.isIntersecting) { tl.classList.add('in'); tlObs.disconnect(); } });
-  }, { threshold: 0.3 });
-  tlObs.observe(tl);
-
-  // Cursor glow + card spotlight
-  const glow = document.getElementById('glow');
-  let gx = 0, gy = 0, tx = 0, ty = 0;
-  window.addEventListener('mousemove', (e) => {
-    tx = e.clientX; ty = e.clientY;
-    glow.style.opacity = 1;
-    document.querySelectorAll('.card').forEach((c) => {
-      const r = c.getBoundingClientRect();
-      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
-    });
-  });
-  (function follow() {
-    gx += (tx - gx) * 0.12;
-    gy += (ty - gy) * 0.12;
-    glow.style.left = gx + 'px';
-    glow.style.top = gy + 'px';
-    requestAnimationFrame(follow);
-  })();
-</script>
 <script src="assets/motion.js" defer></script>
 <script src="assets/scene.js" defer></script>
 </body>

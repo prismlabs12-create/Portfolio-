@@ -16,7 +16,7 @@ portfolio/
 
 ## Before publishing
 
-1. In `index.html`, replace `your.email@example.com` with your real email.
+1. The email and social links in `index.html` are already set to your real accounts.
 2. Replace the LinkedIn link (`https://www.linkedin.com/`) with your profile URL.
 
 ## Publish free on GitHub Pages
@@ -26,4 +26,4 @@ portfolio/
 3. Go to **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
 4. After about a minute, the site is live at `https://<your-username>.github.io/portfolio/`.
 
-Share that link with the Hack2Skills Prompt Wars organisers.
+Share that link with anyone you want to see the portfolio.
