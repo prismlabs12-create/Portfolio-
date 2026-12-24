@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shivansh Bhatt</title>
-<meta name="description" content="Shivansh Bhatt: aspiring technologist and interdisciplinary learner exploring computing, engineering, science and business.">
+<meta name="description" content="Shivansh Bhatt: aspiring technologist and interdisciplinary learner exploring computing and AI, engineering, science and business.">
 <meta property="og:title" content="Shivansh Bhatt">
 <meta property="og:description" content="Curiosity is the starting point.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,7 +36,7 @@ main,footer{position:relative;z-index:1}
 .eyebrow{display:block;margin-bottom:22px}
 h1,h2,h3{font-weight:500;letter-spacing:-.02em;margin:0;text-wrap:balance}
 h2{font-size:clamp(36px,6vw,68px);line-height:1.02}
-h3{font-size:clamp(24px,3vw,32px);line-height:1.15}
+h3{font-size:clamp(22px,2.6vw,28px);line-height:1.2}
 p{margin:0 0 1em;color:var(--mu)}
 .lead{font-size:clamp(20px,2.4vw,26px);line-height:1.45;color:var(--ink)}
 
@@ -58,15 +58,9 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;backdrop-filter:blur(10px)
 .btn{display:inline-flex;align-items:center;gap:18px;margin-top:36px;background:var(--lime);color:var(--lime-ink);text-decoration:none;font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:20px 26px;min-height:56px;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px -12px rgba(198,236,107,.55)}
 .btn svg{width:16px;height:16px}
-
-.visual{position:relative;margin-top:72px;aspect-ratio:16/9;border:1px solid var(--line);background:linear-gradient(160deg,rgba(238,241,234,.05),rgba(238,241,234,.01));overflow:hidden}
-.visual svg{position:absolute;inset:0;width:100%;height:100%}
-.chip{position:absolute;background:var(--ink);color:var(--lime-ink);font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:10px 14px}
-.chip.a{left:20px;top:20px}.chip.b{right:20px;bottom:20px;background:var(--lime)}
-.disc{margin-top:28px;border-top:1px solid var(--line);padding-top:24px;display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}
+.disc{margin-top:72px;border-top:1px solid var(--line);padding-top:24px;display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}
 .disc a{text-decoration:none;font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mu)}
 .disc a:hover{color:var(--lime)}
-.disc span{color:var(--lime);margin-right:6px}
 
 /* sections */
 section{padding:clamp(88px,14vh,160px) 0;border-top:1px solid var(--line)}
@@ -76,27 +70,20 @@ section{padding:clamp(88px,14vh,160px) 0;border-top:1px solid var(--line)}
 
 .about{display:grid;gap:40px;grid-template-columns:1.1fr 1fr}
 .about h2{max-width:14ch}
-.about .body p{font-size:17px}
 .about .body .lead{margin-bottom:24px}
 
-/* projects with sticky visual */
-.proj{display:grid;gap:48px;grid-template-columns:1fr 1fr;align-items:start}
-.proj-visual{position:sticky;top:96px;aspect-ratio:4/5;border:1px solid var(--line);background:#161A16;overflow:hidden}
-.proj-visual svg{position:absolute;inset:0;width:100%;height:100%;transition:opacity .6s ease}
-.proj-visual .cap{position:absolute;left:18px;bottom:16px;right:18px;font:12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mu)}
-.proj-list{display:grid;gap:96px}
-.project{border-top:1px solid var(--line);padding-top:32px}
-.project .meta{margin-bottom:14px}
-.project h3{margin-bottom:18px}
-.project .status{display:inline-block;margin-top:20px;font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lime);border:1px solid rgba(198,236,107,.4);padding:8px 12px}
-.flow{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
-.flow li{border:1px solid var(--line);padding:14px 16px;display:flex;gap:14px;align-items:center;background:var(--card);color:var(--ink)}
-.flow li b{font:12px var(--mono);color:var(--lime);font-weight:400}
-.flow-note{margin-top:14px;font:12px var(--mono);letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
-.kv{display:grid;gap:18px;margin:20px 0 0}
-.kv div{border-top:1px solid var(--line);padding-top:14px}
-.kv dt{font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
-.kv dd{margin:0;color:var(--mu)}
+/* ideas to be made */
+.ideas{display:grid;grid-template-columns:1fr 1.4fr;gap:64px;align-items:start}
+.ideas-visual{position:sticky;top:110px;min-height:320px;border:1px solid var(--line);background:rgba(18,21,18,.55);padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;transition:border-color .6s}
+.ideas-visual .cat-name{font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.02em;color:var(--ink);transition:color .6s}
+.ideas-visual .mono{color:var(--mu)}
+.ideas-visual .dot{width:10px;height:10px;border-radius:50%;background:var(--accent,#C6EC6B);box-shadow:0 0 18px var(--accent,#C6EC6B);transition:background .6s,box-shadow .6s}
+.cat{padding:0 0 56px;margin-bottom:56px;border-bottom:1px solid var(--line)}
+.cat:last-child{border-bottom:0;margin-bottom:0}
+.cat h3{margin-bottom:28px;color:var(--ink)}
+.idea{display:grid;grid-template-columns:1fr;gap:6px;padding:18px 0;border-top:1px solid var(--line)}
+.idea strong{font-weight:500;font-size:18px;color:var(--ink);letter-spacing:-.01em}
+.idea span{font-size:15px;color:var(--mu)}
 
 /* interests spiral */
 .spiral-wrap{position:relative;height:min(92vw,620px);max-width:620px;margin:0 auto}
@@ -109,7 +96,6 @@ section{padding:clamp(88px,14vh,160px) 0;border-top:1px solid var(--line)}
 .lens{padding:28px 22px 0 0}
 .lens h3{font-size:22px;margin-bottom:12px}
 .lens p{font-size:15px}
-.lens .mono{display:block;margin-bottom:14px;color:var(--lime)}
 
 /* toolkit */
 .toolkit{display:grid;gap:0;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line)}
@@ -119,9 +105,8 @@ section{padding:clamp(88px,14vh,160px) 0;border-top:1px solid var(--line)}
 .tk h3{font-size:24px;margin-bottom:18px}
 .tk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .tk li{font:13px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);border:1px solid var(--line);padding:8px 12px}
-.toolkit-note{margin-top:28px;font:12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
 
-/* underwater / certificates */
+/* certificates */
 .deep{position:relative;overflow:hidden;border:1px solid var(--line);background:linear-gradient(180deg,#0E2A2E 0%,#0A1C20 55%,#07141A 100%);padding:clamp(28px,5vw,64px) clamp(20px,4vw,48px)}
 .deep::before{content:"";position:absolute;inset:-20%;background:repeating-linear-gradient(104deg,rgba(150,240,230,.10) 0 2px,transparent 2px 46px);transform:skewX(-14deg);animation:rays 14s linear infinite;opacity:.8;pointer-events:none}
 .deep::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 70% 0%,rgba(198,236,107,.16),transparent 55%);pointer-events:none}
@@ -157,9 +142,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .nav.open nav{display:flex;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:rgba(18,21,18,.96);border-bottom:1px solid var(--line)}
   .nav.open nav a{padding:18px var(--gut);border-top:1px solid var(--line)}
   .menu-btn{display:block}
-  .about,.proj,.contact-grid{grid-template-columns:1fr;gap:32px}
-  .proj-visual{position:relative;top:auto;aspect-ratio:4/5}
-  .proj-list{gap:64px}
+  .about,.contact-grid,.ideas{grid-template-columns:1fr;gap:32px}
+  .ideas-visual{position:relative;top:auto;min-height:0}
   .lenses{grid-template-columns:1fr 1fr}
   .lens{padding:24px 16px 24px 0;border-bottom:1px solid var(--line)}
   .disc{grid-template-columns:1fr 1fr}
@@ -171,8 +155,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .tk,.tk:nth-child(even){padding:28px 0;border-right:0;padding-left:0}
   .lenses{grid-template-columns:1fr}
   .lens{border-bottom:0;padding-right:0}
-  .chip{font-size:11px}
-  .visual{aspect-ratio:4/5}
   .spiral-wrap{height:460px}
   .interest{font-size:10px;padding:7px 9px}
 }
@@ -181,7 +163,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .js .rv{opacity:1;transform:none}
 }
 </style>
-<!-- Three.js (UMD build, loaded before the page script so window.THREE exists when it runs) -->
+<!-- Three.js (UMD build), loaded before the page script -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 </head>
 <body>
@@ -193,7 +175,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <a class="brand" href="#top">SHIVANSH BHATT</a>
     <nav aria-label="Primary">
       <a href="#about">About</a>
-      <a href="#projects">Projects</a>
+      <a href="#ideas">Ideas</a>
       <a href="#interests">Interests</a>
       <a href="#certificates">Certificates</a>
       <a href="#contact">Contact</a>
@@ -210,37 +192,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="mono role">Aspiring technologist / Interdisciplinary learner</p>
     <h2 class="tag">Curiosity is the starting point.</h2>
     <p class="sub">I’m exploring how science, engineering and thoughtful technology can come together to solve meaningful problems.</p>
-    <a class="btn" href="#projects">Explore the work
+    <a class="btn" href="#ideas">Explore the work
       <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6"/></svg>
     </a>
 
-    <div class="visual rv" aria-hidden="true">
-      <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice">
-        <defs>
-          <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-            <stop offset="0" stop-color="#C6EC6B" stop-opacity=".35"/>
-            <stop offset="1" stop-color="#C6EC6B" stop-opacity="0"/>
-          </radialGradient>
-        </defs>
-        <circle cx="520" cy="230" r="220" fill="url(#glow)"/>
-        <g fill="none" stroke="#EEF1EA" stroke-opacity=".18">
-          <circle cx="520" cy="230" r="60"/><circle cx="520" cy="230" r="120"/><circle cx="520" cy="230" r="180"/>
-        </g>
-        <path d="M520 230 m-6 0 a6 6 0 1 0 12 0 a14 14 0 1 0 -28 0 a22 22 0 1 0 44 0 a30 30 0 1 0 -60 0 a38 38 0 1 0 76 0" fill="none" stroke="#C6EC6B" stroke-width="1.2" stroke-opacity=".8"/>
-        <g fill="#EEF1EA">
-          <circle cx="520" cy="230" r="4" fill="#C6EC6B"/>
-          <circle cx="600" cy="160" r="2.5"/><circle cx="440" cy="300" r="2.5"/><circle cx="455" cy="150" r="2"/><circle cx="600" cy="300" r="2"/>
-        </g>
-      </svg>
-      <span class="chip a">AI &amp; Computing</span>
-      <span class="chip b">Hardware exploration</span>
-    </div>
-
     <div class="disc">
-      <a href="#about"><span>01</span>Computing</a>
-      <a href="#projects"><span>02</span>Engineering</a>
-      <a href="#interests"><span>03</span>Science</a>
-      <a href="#interests"><span>04</span>Entrepreneurship</a>
+      <a href="#about">Computing &amp; AI</a>
+      <a href="#ideas">Engineering</a>
+      <a href="#interests">Science</a>
+      <a href="#interests">Entrepreneurship</a>
     </div>
   </div>
 </section>
@@ -248,97 +208,73 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="about">
   <div class="wrap about">
     <div class="rv">
-      <span class="mono eyebrow">01 / About</span>
+      <span class="mono eyebrow">About</span>
       <h2>Not one discipline. The space between them.</h2>
     </div>
     <div class="body rv">
       <p class="lead">I’m Shivansh, an aspiring technologist, engineer and entrepreneur. More than anything, I’m a learner.</p>
-      <p>I’m interested in how things work, and what happens when ideas from different fields meet. Computing offers new tools. Engineering makes ideas tangible. Science asks better questions. Business helps useful ideas reach people.</p>
+      <p>I’m interested in how things work, and what happens when ideas from different fields meet. Computing and AI offer new tools. Engineering makes ideas tangible. Science asks better questions. Business helps useful ideas reach people.</p>
       <p>This is a working record of the questions I’m exploring, the things I want to build and the skills I’m developing. Not a finished picture.</p>
     </div>
   </div>
 </section>
 
-<section id="projects">
+<section id="ideas">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="mono eyebrow">02 / Selected project directions</span>
-      <h2>Ideas into experiments.</h2>
-      <p>Three areas of exploration. No inflated results. No finished-product claims.</p>
+      <h2>Ideas to be made.</h2>
     </div>
 
-    <div class="proj">
-      <div class="proj-visual" aria-hidden="true">
-        <svg id="pv1" viewBox="0 0 400 500" style="opacity:1">
-          <g fill="none" stroke="#EEF1EA" stroke-opacity=".5" stroke-width="1.2">
-            <rect x="60" y="80" width="280" height="64"/><rect x="60" y="210" width="280" height="64"/><rect x="60" y="340" width="280" height="64"/>
-            <path d="M200 144v66M200 274v66"/>
-          </g>
-          <g fill="#C6EC6B"><circle cx="200" cy="144" r="3"/><circle cx="200" cy="274" r="3"/></g>
-          <g font-family="JetBrains Mono,monospace" font-size="13" fill="#EEF1EA" letter-spacing="1">
-            <text x="84" y="118">01  STUDENT ENQUIRY</text><text x="84" y="248">02  VERIFIED INFO</text><text x="84" y="378">03  DRAFT + RECORD</text>
-          </g>
-        </svg>
-        <svg id="pv2" viewBox="0 0 400 500" style="opacity:0">
-          <g fill="none" stroke="#EEF1EA" stroke-opacity=".35" stroke-width="1">
-            <path d="M40 120h120v60h-40v60h80v-40h120v140H40z"/>
-            <path d="M160 300v80h-60"/><path d="M280 260v120h60"/>
-          </g>
-          <g fill="#C6EC6B"><rect x="150" y="240" width="20" height="14"/><rect x="250" y="330" width="14" height="20"/><circle cx="100" cy="150" r="5"/><circle cx="300" cy="400" r="5"/></g>
-          <text x="40" y="460" font-family="JetBrains Mono,monospace" font-size="12" fill="#A3ACA4" letter-spacing="1">ELECTRONICS / EMBEDDED / ROBOTICS</text>
-        </svg>
-        <svg id="pv3" viewBox="0 0 400 500" style="opacity:0">
-          <g fill="none" stroke="#EEF1EA" stroke-opacity=".5">
-            <circle cx="130" cy="250" r="78"/><circle cx="200" cy="250" r="78" stroke="#C6EC6B"/><circle cx="270" cy="250" r="78"/>
-          </g>
-          <g font-family="JetBrains Mono,monospace" font-size="12" letter-spacing="2" text-anchor="middle">
-            <text x="112" y="254" fill="#EEF1EA">LIFE</text><text x="200" y="254" fill="#C6EC6B">SYSTEMS</text><text x="288" y="254" fill="#EEF1EA">MATTER</text>
-          </g>
-        </svg>
-        <span class="cap" id="pvCap">Conceptual workflow / not a product screenshot</span>
+    <div class="ideas">
+      <div class="ideas-visual" id="ideasVisual" aria-hidden="true">
+        <span class="mono">Current area</span>
+        <div>
+          <div class="cat-name" id="catName">Electronics &amp; Robotics</div>
+        </div>
+        <span class="dot" id="catDot"></span>
       </div>
 
-      <div class="proj-list">
-        <article class="project rv" data-vis="1">
-          <p class="mono meta">Project 01 / AI systems / Education</p>
-          <h3>AI Admission Assistant</h3>
-          <p>An assistant designed for coaching institutes. It answers enquiries using verified institute information, keeps enquiry records, and supports lead management with human approval before anything is sent.</p>
-          <p class="mono" style="margin-top:24px">Proposed system</p>
-          <ol class="flow">
-            <li><b>01</b>Student enquiry</li>
-            <li><b>02</b>Verified institute information</li>
-            <li><b>03</b>Draft response + enquiry record</li>
-          </ol>
-          <p class="flow-note">Conceptual workflow / not a product screenshot</p>
-          <span class="status">Concept. Not a working product yet.</span>
-        </article>
+      <div class="ideas-list">
+        <div class="cat" data-cat="Electronics &amp; Robotics" data-accent="#C6EC6B">
+          <h3>Electronics &amp; Robotics</h3>
+          <div class="idea"><strong>Smart Traffic Light System</strong><span>To reduce waiting where traffic changes through the day.</span></div>
+          <div class="idea"><strong>Ultrasonic Distance Detection System</strong><span>To measure distance without contact, a basic building block for robots and safety.</span></div>
+          <div class="idea"><strong>Smart Proximity Alert System</strong><span>To warn people when something gets too close.</span></div>
+          <div class="idea"><strong>Automatic Lighting System</strong><span>To light a space only when and where it is needed.</span></div>
+          <div class="idea"><strong>Bluetooth-Controlled Robot</strong><span>To bring wireless control, motors and sensing together in one build.</span></div>
+          <div class="idea"><strong>Smart Temperature Monitoring System</strong><span>To track temperature over time and alert when it drifts.</span></div>
+          <div class="idea"><strong>Smart Plant Monitoring System</strong><span>To watch soil and light so plants get what they need.</span></div>
+        </div>
 
-        <article class="project rv" data-vis="2">
-          <p class="mono meta">Project 02 / Hardware / Robotics</p>
-          <h3>Home Engineering Experiments</h3>
-          <p>Electronics, embedded systems, robotics and computing projects, built at home to learn by doing. Each experiment is a small, testable build.</p>
-          <dl class="kv">
-            <div><dt>Focus</dt><dd>Circuits, microcontrollers, sensors and simple robots.</dd></div>
-            <div><dt>Approach</dt><dd>Build, measure, change one thing, and record what happened.</dd></div>
-          </dl>
-          <span class="status">Exploratory. No completed build is claimed.</span>
-        </article>
+        <div class="cat" data-cat="Mobile &amp; Software" data-accent="#6CC4B4">
+          <h3>Mobile &amp; Software</h3>
+          <div class="idea"><strong>Plane Tracking Dashboard</strong><span>To show live aircraft movement on one clear screen.</span></div>
+          <div class="idea"><strong>Personal Engineering Dashboard</strong><span>To keep my projects, progress and data in one place.</span></div>
+          <div class="idea"><strong>Personal VPN</strong><span>To understand and control how my own network traffic travels.</span></div>
+          <div class="idea"><strong>Off-Grid Messaging System</strong><span>To communicate when the internet is unavailable.</span></div>
+          <div class="idea"><strong>Network-Wide Ad &amp; Tracker Blocking System</strong><span>To reduce tracking for every device on a home network.</span></div>
+          <div class="idea"><strong>Personal AI Assistant</strong><span>A private assistant shaped around my own work.</span></div>
+          <div class="idea"><strong>AI-Powered Admission Assistant</strong><span>To answer enquiries from verified information and keep a record of each one.</span></div>
+        </div>
 
-        <article class="project rv" data-vis="3">
-          <p class="mono meta">Project 03 / Research / Interdisciplinary</p>
-          <h3>Scientific &amp; Technology Explorations</h3>
-          <p class="lead" style="font-size:20px">Nature asks questions technology can explore.</p>
-          <dl class="kv">
-            <div><dt>Problem</dt><dd>Useful connections between scientific concepts and practical tools can be easy to overlook.</dd></div>
-            <div><dt>Proposed solution</dt><dd>Study a scientific principle, model its behaviour and explore a small technical application.</dd></div>
-            <div><dt>Disciplines</dt><dd>Biology, physics, AI, applied science, modelling and engineering.</dd></div>
-            <div><dt>My contribution</dt><dd>Interdisciplinary interests and a proposed study direction. No research findings are claimed.</dd></div>
-            <div><dt>Development status</dt><dd>Open exploration. No completed study or validated outcome is presented.</dd></div>
-            <div><dt>Challenges</dt><dd>Distinguishing analogy from evidence, evaluating sources and defining testable questions.</dd></div>
-            <div><dt>Possible next steps</dt><dd>Choose a narrow question, review reliable literature and document a modest, measurable experiment.</dd></div>
-          </dl>
-          <span class="status">Open exploration</span>
-        </article>
+        <div class="cat" data-cat="AI, Biology &amp; Healthcare" data-accent="#7FB8FF">
+          <h3>AI, Biology &amp; Healthcare</h3>
+          <div class="idea"><strong>Animal Health Detection System</strong><span>To spot early signs of illness in animals from sensor data.</span></div>
+          <div class="idea"><strong>Technology-Based Menstrual Pain Relief System</strong><span>To explore device-based approaches to period pain, to be checked with experts before any claim is made.</span></div>
+          <div class="idea"><strong>Smart Human Temperature Regulation Wearable</strong><span>To help keep body temperature in a comfortable range.</span></div>
+        </div>
+
+        <div class="cat" data-cat="Robotics &amp; Environmental Technology" data-accent="#E9C46A">
+          <h3>Robotics &amp; Environmental Technology</h3>
+          <div class="idea"><strong>Civic Environment Monitoring Robot</strong><span>To measure environmental conditions across a public space.</span></div>
+          <div class="idea"><strong>Smart Pool Water-Cleaning System</strong><span>To keep pool water cleaner with less manual work.</span></div>
+        </div>
+
+        <div class="cat" data-cat="Advanced Technology Concepts" data-accent="#EEF1EA">
+          <h3>Advanced Technology Concepts</h3>
+          <div class="idea"><strong>Transparent Computing Device</strong><span>To explore computing that blends into the environment.</span></div>
+          <div class="idea"><strong>Pocket-Sized Computing System</strong><span>To explore a small, capable computer.</span></div>
+        </div>
       </div>
     </div>
   </div>
@@ -347,7 +283,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="interests">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="mono eyebrow">03 / Connecting the dots</span>
+      <span class="mono eyebrow">Connecting the dots</span>
       <h2>Four lenses. One curious mind.</h2>
       <p>Select an interest to see what it involves for me. The spiral turns as you scroll.</p>
     </div>
@@ -358,10 +294,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="interest-info" id="interestInfo" aria-live="polite"></p>
 
     <div class="lenses">
-      <div class="lens rv"><span class="mono">01</span><h3>Computing</h3><p>New tools for thinking, building and automating. AI, programming and cybersecurity are where I spend most of my time.</p></div>
-      <div class="lens rv"><span class="mono">02</span><h3>Engineering</h3><p>Electronics, robotics and IoT make ideas tangible. Working hardware teaches things a screen cannot.</p></div>
-      <div class="lens rv"><span class="mono">03</span><h3>Science</h3><p>Biology and physics ask better questions, and show where technology should be humble.</p></div>
-      <div class="lens rv"><span class="mono">04</span><h3>Business</h3><p>Entrepreneurship and startups help useful ideas reach people, and teach what a problem is worth.</p></div>
+      <div class="lens rv"><h3>Computing &amp; AI</h3><p>New tools for thinking, building and automating. AI, programming and cybersecurity are where I spend most of my time.</p></div>
+      <div class="lens rv"><h3>Engineering</h3><p>Electronics, robotics and IoT make ideas tangible. Working hardware teaches things a screen cannot.</p></div>
+      <div class="lens rv"><h3>Science</h3><p>Biology and physics ask better questions, and show where technology should be humble.</p></div>
+      <div class="lens rv"><h3>Entrepreneurship</h3><p>Startups help useful ideas reach people, and teach what a problem is worth.</p></div>
     </div>
   </div>
 </section>
@@ -369,7 +305,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="toolkit">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="mono eyebrow">04 / The human toolkit</span>
+      <span class="mono eyebrow">The human toolkit</span>
       <h2>Skills I’m building.</h2>
       <p>A working list of what I practise. It is not a ranking or a certification.</p>
     </div>
@@ -385,7 +321,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="certificates">
   <div class="wrap">
     <div class="deep rv">
-      <span class="mono eyebrow" style="color:#8FB7AF">05 / Learning runs deep</span>
+      <span class="mono eyebrow" style="color:#8FB7AF">Learning runs deep</span>
       <h2>There’s always more beneath the surface.</h2>
       <p style="color:#B9CCC6;max-width:56ch;margin-top:20px">Certificates as issued. Select one to open the original PDF.</p>
       <div class="certs">
@@ -405,7 +341,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="contact">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="mono eyebrow">06 / Continue the conversation</span>
+      <span class="mono eyebrow">Continue the conversation</span>
       <h2>Let’s talk about what’s worth building.</h2>
     </div>
     <div class="contact-grid">
@@ -462,20 +398,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     rv.forEach(function(el){ io.observe(el); });
   }
 
-  /* project visual follows the project in view */
-  var pv = { '1': document.getElementById('pv1'), '2': document.getElementById('pv2'), '3': document.getElementById('pv3') };
-  var caps = { '1': 'Conceptual workflow / not a product screenshot', '2': 'Illustrative hardware sketch', '3': 'A study of connections / original diagram' };
-  var cap = document.getElementById('pvCap');
+  /* ideas: the sticky panel follows the category in view, and sets the accent for the background */
+  var catName = document.getElementById('catName'), catDot = document.getElementById('catDot');
+  var ideasVisual = document.getElementById('ideasVisual');
+  var accent = '#C6EC6B';
+  window.__accent = accent;
+  function setCat(el){
+    catName.innerHTML = el.getAttribute('data-cat');
+    accent = el.getAttribute('data-accent');
+    window.__accent = accent;
+    catDot.style.setProperty('--accent', accent);
+    catDot.style.background = accent;
+    catDot.style.boxShadow = '0 0 18px ' + accent;
+    ideasVisual.style.borderColor = accent;
+  }
+  var cats = document.querySelectorAll('.cat');
   if ('IntersectionObserver' in window) {
-    var pio = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (!e.isIntersecting) return;
-        var k = e.target.getAttribute('data-vis');
-        ['1','2','3'].forEach(function(n){ pv[n].style.opacity = (n === k) ? 1 : 0; });
-        cap.textContent = caps[k];
-      });
-    }, { rootMargin: '-45% 0px -45% 0px' });
-    document.querySelectorAll('.project').forEach(function(p){ pio.observe(p); });
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) setCat(e.target); });
+    }, { rootMargin: '-40% 0px -45% 0px' });
+    cats.forEach(function(c){ cio.observe(c); });
   }
 
   /* interests on an Archimedean spiral that turns with scroll */
@@ -552,7 +494,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     } else { show('Email: ' + email); }
   });
 
-  /* 3D background: one slow spiral of light, turning with scroll */
+  /* 3D background
+     Scroll path:
+       0.00 - 0.20  atoms: nuclei with orbiting electrons
+       0.20 - 0.33  atoms blast outward and scatter
+       0.33 - 0.52  scattered particles gather into a neural network with signals travelling along synapses
+       0.52 - 0.70  the network dissolves into a double helix (biology)
+       0.70 - 1.00  helix settles, slow spiral
+     Tint follows the accent of the category in view. */
   var canvas = document.getElementById('bg');
   if (!(window.THREE && canvas)) { if (canvas) canvas.style.display = 'none'; return; }
   try {
@@ -566,50 +515,133 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     var group = new T.Group();
     scene.add(group);
 
-    var lime = new T.Color('#C6EC6B'), ink = new T.Color('#EEF1EA'), teal = new T.Color('#6CC4B4');
-    var arms = 3, perArm = mobile ? 220 : 480, total = arms * perArm;
-    var pos = new Float32Array(total * 3), col = new Float32Array(total * 3);
-    var k = 0;
-    for (var a = 0; a < arms; a++) {
-      var armColor = a === 0 ? lime : (a === 1 ? ink : teal);
-      for (var i = 0; i < perArm; i++) {
-        var t = i / perArm;
-        var th = t * Math.PI * 5 + a * (Math.PI * 2 / arms);
-        var rr = 0.6 + t * 5.2;
-        pos[k*3]   = Math.cos(th) * rr;
-        pos[k*3+1] = (t - 0.5) * 6.4;
-        pos[k*3+2] = Math.sin(th) * rr * 0.55;
-        var fade = 0.35 + 0.65 * (1 - t);
-        col[k*3]   = armColor.r * fade;
-        col[k*3+1] = armColor.g * fade;
-        col[k*3+2] = armColor.b * fade;
-        k++;
+    var N = mobile ? 420 : 760;          /* total particles */
+    var NN = mobile ? 96 : 132;          /* neurons (first NN points) */
+    var NUC = 5;                         /* atom nuclei */
+    var rnd = function(a, b){ return a + Math.random() * (b - a); };
+
+    /* targets */
+    var A = new Float32Array(N*3), S = new Float32Array(N*3), NE = new Float32Array(N*3), H = new Float32Array(N*3);
+    var nuc = [];
+    for (var n = 0; n < NUC; n++) {
+      var ang = n / NUC * Math.PI * 2;
+      nuc.push([Math.cos(ang) * 3.2, Math.sin(ang * 2) * 1.2, Math.sin(ang) * 2.2]);
+    }
+    var orbitTilt = [];
+    for (var o = 0; o < N; o++) {
+      var c = nuc[o % NUC];
+      var isNuc = o < NUC * 3;
+      var rr = isNuc ? 0.12 : rnd(0.8, 1.5);
+      var th = rnd(0, Math.PI * 2), ph = rnd(0, Math.PI);
+      var ax = isNuc ? 0 : Math.cos(th) * rr, ay = isNuc ? 0 : Math.sin(th) * rr * Math.cos(ph) * 0.5, az = isNuc ? 0 : Math.sin(th) * rr * Math.sin(ph);
+      A[o*3] = c[0] + ax; A[o*3+1] = c[1] + ay; A[o*3+2] = c[2] + az;
+      var dir = [rnd(-1,1), rnd(-1,1), rnd(-1,1)];
+      var dl = Math.sqrt(dir[0]*dir[0] + dir[1]*dir[1] + dir[2]*dir[2]) || 1;
+      var rad = rnd(7, 11);
+      S[o*3] = dir[0]/dl*rad; S[o*3+1] = dir[1]/dl*rad; S[o*3+2] = dir[2]/dl*rad;
+      orbitTilt.push(0);
+    }
+    /* neurons on four layers */
+    var layers = 4, perLayer = Math.ceil(NN / layers);
+    var neuronIdx = [];
+    for (var q = 0; q < NN; q++) {
+      var L = Math.floor(q / perLayer), J = q % perLayer;
+      var x = -5.2 + L * (10.4 / (layers - 1));
+      var y = (J / (perLayer - 1) - 0.5) * 7.4;
+      var z = Math.sin(J * 1.7 + L) * 1.6;
+      NE[q*3] = x; NE[q*3+1] = y; NE[q*3+2] = z;
+      neuronIdx.push(L);
+    }
+    for (var p = NN; p < N; p++) {
+      var pl = Math.floor(rnd(0, NN));
+      NE[p*3] = NE[pl*3] + rnd(-0.4, 0.4); NE[p*3+1] = NE[pl*3+1] + rnd(-0.4, 0.4); NE[p*3+2] = NE[pl*3+2] + rnd(-0.4, 0.4);
+    }
+    /* synapses: each neuron to up to three in the next layer */
+    var edges = [];
+    for (var s1 = 0; s1 < NN; s1++) {
+      if (neuronIdx[s1] >= layers - 1) continue;
+      for (var e = 0; e < 3; e++) {
+        var tgt = (neuronIdx[s1] + 1) * perLayer + Math.floor(rnd(0, perLayer));
+        if (tgt < NN) edges.push([s1, tgt]);
       }
     }
-    var geo = new T.BufferGeometry();
-    geo.setAttribute('position', new T.BufferAttribute(pos, 3));
-    geo.setAttribute('color', new T.BufferAttribute(col, 3));
-    var mat = new T.PointsMaterial({ size: mobile ? 0.07 : 0.055, vertexColors: true, transparent: true, opacity: 0.85, depthWrite: false });
-    group.add(new T.Points(geo, mat));
+    var E = edges.length;
+    /* double helix: two strands, many turns */
+    for (var hI = 0; hI < N; hI++) {
+      var ht = hI / N;
+      var strand = hI % 2;
+      var hy = (ht - 0.5) * 10.5;
+      var ha = ht * Math.PI * 7 + strand * Math.PI;
+      var hr = 1.9;
+      H[hI*3] = Math.cos(ha) * hr;
+      H[hI*3+1] = hy;
+      H[hI*3+2] = Math.sin(ha) * hr;
+    }
 
-    /* faint orbit rings */
-    var ringMat = new T.LineBasicMaterial({ color: ink, transparent: true, opacity: 0.07 });
-    for (var r2 = 0; r2 < 3; r2++) {
-      var pts = [];
-      for (var j = 0; j <= 160; j++) {
-        var q = j / 160 * Math.PI * 2, rad = 2.2 + r2 * 1.7;
-        pts.push(new T.Vector3(Math.cos(q) * rad, 0, Math.sin(q) * rad * 0.55));
+    /* render objects */
+    var cur = new Float32Array(N*3);
+    var geo = new T.BufferGeometry();
+    geo.setAttribute('position', new T.BufferAttribute(cur, 3));
+    var pmat = new T.PointsMaterial({ size: mobile ? 0.085 : 0.07, color: new T.Color('#C6EC6B'), transparent: true, opacity: 0.9, depthWrite: false });
+    var points = new T.Points(geo, pmat);
+    group.add(points);
+
+    var eCur = new Float32Array(E*6);
+    var eGeo = new T.BufferGeometry();
+    eGeo.setAttribute('position', new T.BufferAttribute(eCur, 3));
+    var emat = new T.LineBasicMaterial({ color: new T.Color('#C6EC6B'), transparent: true, opacity: 0 });
+    var edgeLines = new T.LineSegments(eGeo, emat);
+    group.add(edgeLines);
+
+    var PULSES = mobile ? 18 : 34;
+    var pulseE = [], pulseT = [];
+    for (var pu = 0; pu < PULSES; pu++) { pulseE.push(Math.floor(rnd(0, Math.max(1, E)))); pulseT.push(rnd(0, 1)); }
+    var pCur = new Float32Array(PULSES*3);
+    var pGeo = new T.BufferGeometry();
+    pGeo.setAttribute('position', new T.BufferAttribute(pCur, 3));
+    var pmat2 = new T.PointsMaterial({ size: mobile ? 0.13 : 0.11, color: new T.Color('#EEF1EA'), transparent: true, opacity: 0, depthWrite: false });
+    var pulses = new T.Points(pGeo, pmat2);
+    group.add(pulses);
+
+    /* helper: smooth blend */
+    function sm(x){ x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }
+    function lerp3(out, a, b, t){
+      for (var i = 0; i < N*3; i++) out[i] = a[i] + (b[i] - a[i]) * t;
+    }
+
+    /* fill cur for a given phase (0 = atoms, 1 = blast, 2 = network, 3 = helix) */
+    function build(ph){
+      var k;
+      if (ph < 0.2) {
+        lerp3(cur, A, A, 0);
+        for (k = 0; k < N*3; k++) cur[k] = A[k];
+      } else if (ph < 0.33) {
+        var f = sm((ph - 0.2) / 0.13);
+        for (k = 0; k < N*3; k++) cur[k] = A[k] + (S[k] - A[k]) * f;
+      } else if (ph < 0.52) {
+        var g = sm((ph - 0.33) / 0.19);
+        for (k = 0; k < N*3; k++) cur[k] = S[k] + (NE[k] - S[k]) * g;
+      } else if (ph < 0.70) {
+        var h = sm((ph - 0.52) / 0.18);
+        for (k = 0; k < N*3; k++) cur[k] = NE[k] + (H[k] - NE[k]) * h;
+      } else {
+        for (k = 0; k < N*3; k++) cur[k] = H[k];
       }
-      var ring = new T.Line(new T.BufferGeometry().setFromPoints(pts), ringMat);
-      ring.rotation.x = 0.2 * (r2 + 1);
-      group.add(ring);
+    }
+
+    /* neural weight: how much of the network is visible */
+    function netWeight(ph){
+      if (ph < 0.33) return 0;
+      if (ph < 0.52) return sm((ph - 0.33) / 0.19);
+      if (ph < 0.70) return 1 - sm((ph - 0.52) / 0.18);
+      return 0;
     }
 
     function resize(){
       var w = window.innerWidth, h = window.innerHeight;
       renderer.setSize(w, h, false);
       camera.aspect = w / h;
-      camera.position.set(0, 0, w < 700 ? 16 : 13);
+      camera.position.set(0, 0, w < 700 ? 17 : 14);
       camera.updateProjectionMatrix();
     }
     resize();
@@ -621,18 +653,67 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     }, { passive: true });
     document.addEventListener('visibilitychange', function(){ visible = !document.hidden; });
 
-    var last = performance.now(), spin = 0;
+    /* tint */
+    var tint = new T.Color('#C6EC6B'), target = new T.Color('#C6EC6B');
+    var last = performance.now(), t0 = last, spin = 0;
+
     function frame(now){
-      requestAnimationFrame(frame);
+      if (!reduce) requestAnimationFrame(frame);
       if (!visible) { last = now; return; }
       var dt = Math.min(0.05, (now - last) / 1000); last = now;
-      sc += (scT - sc) * 0.06;
-      spin += dt * 0.08;
-      group.rotation.y = spin + sc * Math.PI * 2;
-      group.rotation.x = 0.35 + sc * 0.5;
+      sc += (scT - sc) * 0.07;
+      var ph = Math.min(1, Math.max(0, sc)) * 1.0;
+      build(ph);
+      /* atoms: subtle orbit */
+      var tt = (now - t0) / 1000;
+      if (ph < 0.2) {
+        for (var k2 = 0; k2 < N; k2++) {
+          if (k2 < NUC * 3) continue;
+          var x0 = A[k2*3] - nuc[k2 % NUC][0], z0 = A[k2*3+2] - nuc[k2 % NUC][2];
+          var a2 = tt * 0.6 + k2 * 0.01;
+          cur[k2*3]   = nuc[k2 % NUC][0] + x0 * Math.cos(a2) - z0 * Math.sin(a2);
+          cur[k2*3+2] = nuc[k2 % NUC][2] + x0 * Math.sin(a2) + z0 * Math.cos(a2);
+        }
+      }
+      geo.attributes.position.needsUpdate = true;
+
+      /* edges follow the neurons */
+      var nw = netWeight(ph);
+      for (var ei = 0; ei < E; ei++) {
+        var ed = edges[ei], a = ed[0] * 3, b = ed[1] * 3, o6 = ei * 6;
+        eCur[o6]   = cur[a];   eCur[o6+1] = cur[a+1]; eCur[o6+2] = cur[a+2];
+        eCur[o6+3] = cur[b];   eCur[o6+4] = cur[b+1]; eCur[o6+5] = cur[b+2];
+      }
+      eGeo.attributes.position.needsUpdate = true;
+      emat.opacity = 0.22 * nw;
+
+      /* signals travel along synapses */
+      for (var pi = 0; pi < PULSES; pi++) {
+        pulseT[pi] += dt * (0.35 + (pi % 5) * 0.08);
+        if (pulseT[pi] > 1) { pulseT[pi] = 0; pulseE[pi] = Math.floor(rnd(0, Math.max(1, E))); }
+        if (E > 0) {
+          var pe = edges[pulseE[pi]], pa = pe[0] * 3, pb = pe[1] * 3, pt = pulseT[pi];
+          pCur[pi*3]   = cur[pa]   + (cur[pb]   - cur[pa])   * pt;
+          pCur[pi*3+1] = cur[pa+1] + (cur[pb+1] - cur[pa+1]) * pt;
+          pCur[pi*3+2] = cur[pa+2] + (cur[pb+2] - cur[pa+2]) * pt;
+        }
+      }
+      pGeo.attributes.position.needsUpdate = true;
+      pmat2.opacity = 0.9 * nw;
+
+      /* tint toward the accent of the category in view */
+      var acc = window.__accent || '#C6EC6B';
+      target.set(acc);
+      tint.lerp(target, 0.04);
+      pmat.color.copy(tint);
+      emat.color.copy(tint);
+
+      spin += dt * 0.06;
+      group.rotation.y = spin + sc * Math.PI * 1.2;
+      group.rotation.x = 0.3 + Math.sin(sc * Math.PI) * 0.15;
       renderer.render(scene, camera);
     }
-    if (reduce) { group.rotation.x = 0.35; renderer.render(scene, camera); }
+    if (reduce) { sc = 0.6; scT = 0.6; frame(performance.now()); }
     else { requestAnimationFrame(frame); }
   } catch (err) {
     canvas.style.display = 'none';
