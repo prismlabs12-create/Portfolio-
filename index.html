@@ -55,13 +55,13 @@ html.lenis,html.lenis body{height:auto}
 .idx{font:500 14px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--lime)}
 .paper{background:var(--paper);color:var(--paper-ink);--mu:var(--paper-mu)}
 .paper .idx{color:var(--lime-ink)}
-.forest{background:var(--forest)}
+.forest{background:transparent}
 .head h2{font:700 clamp(40px,6.2vw,88px)/.98 var(--sans);letter-spacing:-.04em;margin-top:14px}
 .lead{font-size:clamp(17px,1.5vw,20px);color:var(--mu);max-width:58ch;margin-top:18px}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--line);font:500 16px/1 var(--sans);text-decoration:none;color:inherit;background:transparent;cursor:pointer;white-space:nowrap;transition:background .3s,border-color .3s,color .3s}
-.btn-primary{background:var(--lime);border-color:var(--lime);color:#0c120e}
+.btn-primary{background:#c8f560;border-color:#c8f560;color:#0c120e}
 .btn-ghost:hover{border-color:var(--line-strong)}
 .paper .btn-ghost{border-color:rgba(12,18,14,.22)}
 .mag{transition:transform .7s cubic-bezier(.2,1.3,.4,1),scale .3s var(--ease)}
@@ -90,7 +90,9 @@ body.lit .pull{pointer-events:none;opacity:.5}
 .nav{position:fixed;top:0;left:0;right:0;z-index:50;color:var(--nc,#fff);opacity:0;pointer-events:none;transition:opacity 1.2s var(--ease)}
 body.lit .nav{opacity:1;pointer-events:auto}
 .nav.lt{--nc:#0c120e;--pill:rgba(12,18,14,.1)}
-.nav-in{width:min(1120px,100% - 32px);margin-inline:auto;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nav::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--bg);opacity:0;transition:opacity .4s var(--ease)}
+.nav.sc::before{opacity:.94}
+.nav-in{position:relative;width:min(1120px,100% - 32px);margin-inline:auto;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{font:600 18px var(--sans);text-decoration:none;letter-spacing:-.02em;color:inherit}
 .logo span{color:inherit}
 .links{position:relative;display:flex}
@@ -124,19 +126,19 @@ body.lit .next{opacity:1;pointer-events:auto;transform:none}
 .fx{position:absolute;inset:0;width:100%;height:100%}
 
 /* statement */
-#statement{background:var(--bg)}
+#statement{background:transparent}
 #statement .stage{display:grid;place-items:center}
 .glow{position:absolute;inset:0;background:radial-gradient(60vmax 50vmax at 50% 60%,rgba(200,245,96,.17),transparent 70%);opacity:0}
 .stmt{position:absolute;left:0;right:0;padding:0 18px;text-align:center;font:700 clamp(34px,7vw,104px)/.98 var(--sans);letter-spacing:-.045em;text-transform:uppercase;opacity:0;will-change:opacity,transform}
 
 /* name */
-#name{background:var(--bg)}
+#name{background:transparent}
 .name-copy{position:absolute;left:0;right:0;bottom:8svh;padding:0 18px;text-align:center;opacity:0;will-change:opacity}
 .name-copy .tl{font:600 clamp(18px,2vw,24px)/1.3 var(--sans);letter-spacing:-.01em}
 .name-copy .desc{font-size:clamp(16px,1.4vw,18px);color:var(--mu);max-width:58ch;margin:12px auto 0}
 
 /* universe */
-#universe{background:var(--bg)}
+#universe{background:transparent}
 .uni{position:absolute;left:0;right:0;bottom:7svh;text-align:center;padding:0 18px}
 .uni .idx{font-size:14px}
 .uni h2{font:600 clamp(26px,3.6vw,46px)/1.1 var(--sans);letter-spacing:-.025em;margin-top:8px}
@@ -147,7 +149,7 @@ body.lit .next{opacity:1;pointer-events:auto;transform:none}
 .about-wrap .lead{max-width:60ch}
 .orbit{list-style:none;padding:0;margin:6svh 0 0;display:grid;gap:14px;justify-items:center;position:relative}
 .figure-wrap{display:grid;place-items:center;padding:12px 0}
-.figure{width:clamp(150px,20vw,210px);height:auto;animation:float 7s ease-in-out infinite}
+.figure{width:clamp(150px,20vw,210px);height:auto;animation:float 7s ease-in-out infinite;filter:drop-shadow(0 0 1px rgba(200,245,96,.85)) drop-shadow(0 0 22px rgba(200,245,96,.16))}
 @keyframes float{50%{transform:translateY(-14px)}}
 .card{width:min(280px,88vw);will-change:transform}
 .card-in{background:#fff;border:1px solid rgba(12,18,14,.12);border-radius:14px;padding:16px 18px;box-shadow:0 22px 44px -26px rgba(12,18,14,.4);transition:box-shadow .5s var(--ease),border-color .5s;transform-style:preserve-3d}
@@ -215,13 +217,14 @@ body.lit .next{opacity:1;pointer-events:auto;transform:none}
 
 /* contact */
 #contact{padding:16svh 0 10svh}
-.channels{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:8svh}
-.chan{display:grid;gap:8px;align-content:start;min-height:150px;padding:24px;border:1px solid rgba(12,18,14,.14);border-radius:14px;background:#fff;color:var(--paper-ink);text-decoration:none;font:600 clamp(22px,2.3vw,28px)/1.1 var(--sans);letter-spacing:-.02em;cursor:pointer;text-align:left;width:100%}
-.chan small{font:400 15px/1.4 var(--sans);color:var(--paper-mu);letter-spacing:0;overflow-wrap:anywhere}
+.channels{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:8svh}
+.chan{position:relative;isolation:isolate;overflow:hidden;display:grid;gap:8px;align-content:start;min-height:130px;padding:24px;border:1px solid rgba(12,18,14,.14);border-radius:14px;background:#fff;color:var(--paper-ink);text-decoration:none;font:600 clamp(22px,2.3vw,28px)/1.1 var(--sans);letter-spacing:-.02em;cursor:pointer;text-align:left;width:100%;padding:20px}
+.chan small{font:400 14px/1.4 var(--sans);color:var(--paper-mu);letter-spacing:0;overflow-wrap:anywhere}
 .chan.copied small{color:var(--lime-ink)}
 .ig{margin-top:26px;font-size:16px}
 .ig a{color:var(--paper-ink)}
-@media (max-width:760px){.channels{grid-template-columns:1fr}}
+@media (max-width:960px){.channels{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.channels{grid-template-columns:1fr}}
 .finale{position:relative;height:90svh;overflow:hidden;background:radial-gradient(60vmax 44vmax at 50% 40%,#f8f9f5,var(--paper))}
 .finale .fx{position:absolute;inset:0;width:100%;height:100%}
 .stay{position:absolute;left:0;right:0;bottom:9svh;padding:0 18px;text-align:center;font:600 clamp(16px,2vw,22px)/1.4 var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--paper-ink)}
@@ -245,6 +248,32 @@ dialog::backdrop{background:rgba(2,6,4,.8)}
 .dlg .lnk{display:inline-flex;align-self:start}
 @media (max-width:600px){.dlg dl div{grid-template-columns:1fr;gap:4px}}
 
+/* background, theme, switches, venom, extras */
+.bgc{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer{position:relative;z-index:1}
+html[data-theme="light"]{--bg:#eef2ec;--ink:#0c120e;--mu:#4d5b52;--lime:#4c7410;--line:rgba(76,116,16,.28);--line-strong:rgba(76,116,16,.55);--nc:#0c120e;--pill:rgba(12,18,14,.1)}
+body.lit.dim .room{opacity:.25}
+body.lit.dim .beam{opacity:.15}
+.switches{display:flex;gap:6px;align-items:center}
+.nav .switches{display:flex}
+@media (max-width:860px){.nav .switches{display:none}}
+@media (max-width:1180px){.nav .sw-l{display:none}}
+.menu .switches{margin-top:28px;justify-content:flex-start;flex-wrap:wrap}
+.switch{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:inherit;font:500 14px/1 var(--sans);cursor:pointer}
+.sw-track{position:relative;width:44px;height:26px;border-radius:999px;background:rgba(127,127,127,.4);box-shadow:inset 0 2px 4px rgba(0,0,0,.35);transition:background .4s var(--ease)}
+.sw-knob{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#f3f5f1;box-shadow:0 3px 8px rgba(0,0,0,.4);transition:transform .45s cubic-bezier(.3,1.4,.5,1)}
+.switch[aria-checked="true"] .sw-track{background:#c8f560}
+.switch[aria-checked="true"] .sw-knob{transform:translateX(18px)}
+.switch:active .sw-knob{width:24px}
+.ico{display:inline-block;width:26px;height:26px;margin-right:10px;vertical-align:-7px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.chan::before{content:"";position:absolute;inset:-14%;z-index:-1;background:radial-gradient(60% 60% at 30% 40%,rgba(200,245,96,.6),transparent 70%),radial-gradient(50% 50% at 75% 65%,rgba(76,116,16,.45),transparent 70%);opacity:0;transform:scale(.6);filter:url(#venom);transition:opacity .5s var(--ease),transform .8s var(--ease)}
+.chan:hover::before,.chan:focus-visible::before{opacity:1;transform:scale(1)}
+.copy-row{margin-top:18px}
+.explore{margin-top:8svh;border-top:1px solid var(--line);padding-top:24px}
+.explore ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:14px}
+.explore li{color:var(--mu);max-width:70ch}
+.explore strong{color:var(--ink);font-weight:600}
+
 /* reveal */
 .js .rv{opacity:0;transform:translate3d(0,24px,0);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .js .rv.in{opacity:1;transform:none}
@@ -256,6 +285,8 @@ dialog::backdrop{background:rgba(2,6,4,.8)}
 </style>
 </head>
 <body>
+<canvas class="bgc" id="bg" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="venom" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="3" result="n"><animate attributeName="baseFrequency" dur="6s" values="0.012;0.02;0.012" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="38"/></filter></svg>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
@@ -271,6 +302,10 @@ dialog::backdrop{background:rgba(2,6,4,.8)}
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
+    <div class="switches">
+      <button class="switch" type="button" role="switch" aria-checked="false" data-sw="theme" aria-label="Day mode"><span class="sw-track"><span class="sw-knob"></span></span><span class="sw-l">Day mode</span></button>
+      <button class="switch" type="button" role="switch" aria-checked="true" data-sw="lights" aria-label="Room light"><span class="sw-track"><span class="sw-knob"></span></span><span class="sw-l">Room light</span></button>
+    </div>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
 </header>
@@ -284,6 +319,10 @@ dialog::backdrop{background:rgba(2,6,4,.8)}
     <a href="#certificates">Certificates</a>
     <a href="#contact">Contact</a>
   </nav>
+  <div class="switches" aria-label="Display settings">
+    <button class="switch" type="button" role="switch" aria-checked="false" data-sw="theme" aria-label="Day mode"><span class="sw-track"><span class="sw-knob"></span></span><span class="sw-l">Day mode</span></button>
+    <button class="switch" type="button" role="switch" aria-checked="true" data-sw="lights" aria-label="Room light"><span class="sw-track"><span class="sw-knob"></span></span><span class="sw-l">Room light</span></button>
+  </div>
 </div>
 
 <button class="hold" id="hold" type="button"><span>Hold to skip to About</span></button>
@@ -354,11 +393,11 @@ dialog::backdrop{background:rgba(2,6,4,.8)}
               </radialGradient>
             </defs>
             <ellipse cx="100" cy="246" rx="50" ry="6" fill="rgba(12,18,14,.14)"/>
-            <rect x="62" y="104" width="76" height="118" rx="38" fill="url(#gBody)"/>
-            <rect x="40" y="110" width="22" height="92" rx="11" fill="url(#gBody)"/>
-            <rect x="138" y="110" width="22" height="92" rx="11" fill="url(#gBody)"/>
-            <circle cx="100" cy="72" r="36" fill="url(#gBody)"/>
-            <path d="M60 70 a40 40 0 0 1 80 0" fill="none" stroke="#0c120e" stroke-width="6" stroke-linecap="round"/>
+            <rect x="62" y="104" width="76" height="118" rx="38" fill="#070b09"/>
+            <rect x="40" y="110" width="22" height="92" rx="11" fill="#070b09"/>
+            <rect x="138" y="110" width="22" height="92" rx="11" fill="#070b09"/>
+            <circle cx="100" cy="72" r="36" fill="#070b09"/>
+            <path d="M60 70 a40 40 0 0 1 80 0" fill="none" stroke="#c8f560" stroke-width="4" stroke-linecap="round"/>
             <rect x="52" y="62" width="16" height="32" rx="7" fill="#c8f560"/>
             <rect x="132" y="62" width="16" height="32" rx="7" fill="#c8f560"/>
           </svg>
@@ -433,6 +472,21 @@ dialog::backdrop{background:rgba(2,6,4,.8)}
           <button class="btn btn-ghost mag" type="button" data-case="study"><span class="mag-in">Open case study</span></button>
         </div>
       </article>
+      <article class="proj rv" data-proj>
+        <h3 class="pname">AI Admission Assistant</h3>
+        <p class="pline">An AI-powered admission assistant concept for coaching institutes.</p>
+        <div class="proj-row">
+          <span class="status">Concept</span>
+          <button class="btn btn-ghost mag" type="button" data-case="admission"><span class="mag-in">Open case study</span></button>
+        </div>
+      </article>
+      <div class="explore rv">
+        <p class="idx">Exploration areas</p>
+        <ul>
+          <li><strong>Engineering and electronics experiments.</strong> Practical home projects in electronics, embedded systems, robotics and computing.</li>
+          <li><strong>Scientific and technology explorations.</strong> Work at the intersection of biology, AI, physics and engineering.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -448,19 +502,19 @@ dialog::backdrop{background:rgba(2,6,4,.8)}
       <div class="sky" id="sky">
         <svg class="conn" id="conn" aria-hidden="true"><line id="ln" x1="0" y1="0" x2="0" y2="0"/></svg>
         <div class="core" aria-hidden="true">Areas</div>
-        <button class="node" type="button" aria-pressed="false" data-kw="python ai web development coding">Technology &amp; Computing</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="robotics building problem solving">Engineering &amp; Innovation</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="research biology complex systems">Science &amp; Research</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="mathematics modelling logic">Mathematics &amp; Problem Solving</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="sales outreach business models entrepreneurship">Business &amp; Entrepreneurship</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="financial literacy economics risk">Finance &amp; Economics</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="sustainability environment systems">Environment &amp; Sustainability</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="healthcare education">Healthcare &amp; Education</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="aerospace systems">Defence &amp; Aerospace</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="communication networking leadership">Leadership &amp; Networking</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="digital content websites design">Digital Creation</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="infrastructure global development">Infrastructure &amp; Global Development</button>
-        <button class="node" type="button" aria-pressed="false" data-kw="emerging technology ai future">Innovation &amp; Future Technologies</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="python ai web development coding" data-x="Covers how software, data and systems are built and run. I'm exploring Python and AI tools to understand how real systems work.">Technology &amp; Computing</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="robotics building problem solving" data-x="Covers turning ideas into working machines and devices. I'm exploring robotics, electronics and small prototypes built at home.">Engineering &amp; Innovation</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="research biology complex systems" data-x="Covers asking precise questions and testing them against evidence. I'm exploring biology and physics, and how research moves from question to result.">Science &amp; Research</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="mathematics modelling logic" data-x="Covers the language behind models, algorithms and quantitative reasoning. I'm exploring how mathematical thinking supports clear problem-solving.">Mathematics &amp; Problem Solving</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="sales outreach business models entrepreneurship" data-x="Covers turning an idea into a venture that serves customers. I'm exploring startups, customer outreach and how a product creates value.">Business &amp; Entrepreneurship</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="financial literacy economics risk" data-x="Covers how money, markets and incentives shape decisions. I'm exploring financial literacy and the business models behind products.">Finance &amp; Economics</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="sustainability environment systems" data-x="Covers systems that manage resources and impact over time. I'm exploring how technology can reduce environmental cost.">Environment &amp; Sustainability</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="healthcare education" data-x="Covers improving how people are cared for and how they learn. I'm exploring where technology and AI can help in both.">Healthcare &amp; Education</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="aerospace systems" data-x="Covers engineering for demanding environments, from flight to defence systems. I'm exploring the systems thinking and reliability involved.">Defence &amp; Aerospace</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="communication networking leadership" data-x="Covers coordinating people and building relationships that help ideas move. I'm exploring communication and networking through outreach.">Leadership &amp; Networking</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="digital content websites design" data-x="Covers designing and publishing digital work. I'm exploring web development and how interfaces communicate with people.">Digital Creation</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="infrastructure global development" data-x="Covers the physical and digital systems societies depend on. I'm exploring how technology supports them at scale.">Infrastructure &amp; Global Development</button>
+        <button class="node" type="button" aria-pressed="false" data-kw="emerging technology ai future" data-x="Covers new technologies that could change how things are built. I'm exploring AI, quantum computing and the Internet of Things.">Innovation &amp; Future Technologies</button>
       </div>
       <div class="panel" id="panel" aria-live="polite">
         <p>Select an area to see what it covers for me.</p>
@@ -500,11 +554,12 @@ dialog::backdrop{background:rgba(2,6,4,.8)}
         <p class="lead">I’m interested in technology, research, meaningful projects and conversations with people who are curious about understanding and building the future.</p>
       </header>
       <div class="channels rv">
-        <a class="chan mag" href="https://github.com/prismlabs12-create" target="_blank" rel="noopener"><span class="mag-in">GitHub</span><small>github.com/prismlabs12-create</small></a>
-        <a class="chan mag" href="https://www.linkedin.com/in/shivansh-bhatt-23b320420" target="_blank" rel="noopener"><span class="mag-in">LinkedIn</span><small>Shivansh Bhatt</small></a>
-        <button class="chan mag" type="button" data-copy="bhattshivansh2789@gmail.com"><span class="mag-in">Email</span><small data-label>bhattshivansh2789@gmail.com · tap to copy</small></button>
+        <a class="chan mag" href="https://github.com/prismlabs12-create" target="_blank" rel="noopener noreferrer"><span class="mag-in"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3-1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>GitHub</span><small>github.com/prismlabs12-create</small></a>
+        <a class="chan mag" href="https://www.linkedin.com/in/shivansh-bhatt-23b320420/" target="_blank" rel="noopener noreferrer"><span class="mag-in"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2a2 2 0 0 1 4 0v3"/></svg>LinkedIn</span><small>linkedin.com/in/shivansh-bhatt-23b320420</small></a>
+        <a class="chan mag" href="https://www.instagram.com/shivanshbhatt12/" target="_blank" rel="noopener noreferrer"><span class="mag-in"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>Instagram</span><small>@shivanshbhatt12</small></a>
+        <a class="chan mag" href="mailto:bhattshivansh2789@gmail.com"><span class="mag-in"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email</span><small>bhattshivansh2789@gmail.com</small></a>
       </div>
-      <p class="ig rv">Instagram: <a href="https://www.instagram.com/shivanshbhatt12" target="_blank" rel="noopener">@shivanshbhatt12</a></p>
+      <div class="copy-row rv"><button class="btn btn-ghost mag" type="button" data-copy="bhattshivansh2789@gmail.com"><span class="mag-in" data-label>Copy email address</span></button></div>
     </div>
   </section>
 
@@ -690,11 +745,11 @@ $$('.mag').forEach(el => {
 /* ---------- copy email with confirmation ---------- */
 $$('[data-copy]').forEach(btn => {
   btn.addEventListener('click', async () => {
-    const v = btn.dataset.copy, label = btn.querySelector('[data-label]');
+    const v = btn.dataset.copy, label = btn.querySelector('[data-label]'), orig = label ? label.textContent : '';
     try { await navigator.clipboard.writeText(v); } catch (_) { /* fall through to the visible address */ }
     btn.classList.add('copied');
     if (label) label.textContent = 'Copied to clipboard';
-    setTimeout(() => { btn.classList.remove('copied'); if (label) label.textContent = v + ' · tap to copy'; }, 1800);
+    setTimeout(() => { btn.classList.remove('copied'); if (label) label.textContent = orig; }, 1800);
   });
 });
 
@@ -754,7 +809,7 @@ nodes.forEach((n, i) => n.addEventListener('click', () => {
   nodes.forEach((o, j) => o.setAttribute('aria-pressed', String(j === areaSel)));
   panel.innerHTML = areaSel < 0
     ? '<p>Select an area to see what it covers for me.</p>'
-    : `<h3>${nodes[i].textContent}</h3><p>Keywords: ${nodes[i].dataset.kw.split(' ').join(', ')}.</p>`;
+    : `<h3>${nodes[i].textContent}</h3><p>${nodes[i].dataset.x}</p>`;
 }));
 qInput.addEventListener('input', () => {
   const v = qInput.value.trim().toLowerCase();
@@ -838,6 +893,7 @@ function updateScroll(sy) {
   setPill(idx);
   const lt = [SEC.about, SEC.contact, SEC.finale].some(s => s && sy + 40 >= s.top && sy + 40 < s.top + s.h);
   $('#nav').classList.toggle('lt', lt);
+  $('#nav').classList.toggle('sc', sy > 60);
   // progress ring
   const max = Math.max(1, root.scrollHeight - H);
   ring.style.strokeDashoffset = (138.2 * (1 - clamp(sy / max))).toFixed(1);
@@ -931,7 +987,7 @@ function drawUni(f, p) {
   const s = p * (SH - 1), k = Math.min(SH - 2, Math.floor(s)), fr = s - k;
   const A = SHAPES[k], B = SHAPES[k + 1];
   const cx = f.w / 2, cy = f.h / 2, U = Math.min(f.w * 0.42, f.h * 0.5);
-  ctx.fillStyle = 'rgba(200,245,96,0.88)';
+  ctx.fillStyle = `rgba(${FXC},0.88)`;
   for (let i = 0; i < n; i++) {
     const q = clamp((fr - UDELAY[i]) / 0.65), t = q * q * (3 - 2 * q);
     const x = cx + lerp(A[2 * i], B[2 * i], t) * U, y = cy + lerp(A[2 * i + 1], B[2 * i + 1], t) * U;
@@ -939,7 +995,7 @@ function drawUni(f, p) {
     ctx.fillRect(x - 1, y - 1, 2.2, 2.2);
   }
   if (k === SH - 2 && fr > 0.4) {
-    ctx.strokeStyle = `rgba(200,245,96,${(0.16 * sm(0.4, 1, fr)).toFixed(3)})`;
+    ctx.strokeStyle = `rgba(${FXC},${(0.16 * sm(0.4, 1, fr)).toFixed(3)})`;
     ctx.lineWidth = 1;
     ctx.beginPath();
     for (let i = 0; i < n; i++) {
@@ -1024,7 +1080,7 @@ function finalP() {
 }
 function drawFx(f, t) {
   if (f.kind === 'name') {
-    drawCloud(f, SEC.name ? SEC.name.p : 0, t, 'rgba(200,245,96,0.92)');
+    drawCloud(f, SEC.name ? SEC.name.p : 0, t, `rgba(${FXC},0.92)`);
   } else if (f.kind === 'uni') {
     if (!SEC.universe) return;
     f.ctx.clearRect(0, 0, f.w, f.h);
@@ -1056,6 +1112,7 @@ function frame(now) {
     updateScroll(sy);
   }
   for (const f of FX) if (f.vis) drawFx(f, t);
+  bgFrame(t, sy);
   orbitFrame();
   skyFrame(t);
   tiltFrame();
@@ -1073,6 +1130,81 @@ function init() {
   measure();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
   requestAnimationFrame(frame);
+}
+
+/* ---------- theme and room light ---------- */
+let FXC = '200,245,96';
+function setTheme(light) {
+  root.dataset.theme = light ? 'light' : 'dark';
+  FXC = light ? '76,116,16' : '200,245,96';
+  $$('[data-sw="theme"]').forEach(b => b.setAttribute('aria-checked', String(light)));
+  try { localStorage.setItem('pf-theme', light ? 'light' : 'dark'); } catch (_) {}
+}
+function setLights(on) {
+  body.classList.toggle('dim', !on);
+  $$('[data-sw="lights"]').forEach(b => b.setAttribute('aria-checked', String(on)));
+}
+$$('.switch').forEach(b => b.addEventListener('click', () => {
+  const on = b.getAttribute('aria-checked') !== 'true';
+  if (b.dataset.sw === 'theme') setTheme(on); else setLights(on);
+}));
+try { if (localStorage.getItem('pf-theme') === 'light') setTheme(true); } catch (_) {}
+
+/* ---------- case studies and certificate viewer ---------- */
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const dlg = $('#dlg'), dlgBody = $('#dlgBody');
+const CASES = {
+  seige: { name: 'SEIGE', line: 'A football app for players.', status: 'Retired', f: {} },
+  study: { name: 'AI Exam Study App', line: 'Study help for every exam.', status: 'Retired', f: {} },
+  admission: { name: 'AI Admission Assistant', line: 'An AI-powered admission assistant concept for coaching institutes.', status: 'Concept. Not verified as a working product.', f: {
+    'Problem': 'Coaching institutes receive repeated enquiries that need accurate, institute-specific answers.',
+    'Proposed solution': 'Answer enquiries using verified institute information, record conversations, support lead management, and keep a human in the loop to approve responses.' } }
+};
+const FIELDS = ['Problem', 'Motivation', 'Proposed solution', 'Technology', 'My contribution', 'Challenges', 'Future improvements'];
+function openCase(key) {
+  const c = CASES[key];
+  const rows = FIELDS.map(k => `<div><dt>${k}</dt><dd>${esc(c.f[k] || 'To be added.')}</dd></div>`).join('') + `<div><dt>Development status</dt><dd>${esc(c.status)}</dd></div>`;
+  dlgBody.innerHTML = `<button class="dlg-x" type="button" data-close>Close</button><p class="idx">Case study</p><h3 id="dlg-title">${esc(c.name)}</h3><p class="lead">${esc(c.line)}</p><dl>${rows}</dl>`;
+  dlg.showModal();
+}
+const CERTS = [
+  { t: 'Using AI in the Workplace', d: 'Completed 21 December 2026', img: 'assets/certificates/ai-in-workplace-forage-preview.png', pdf: 'assets/certificates/ai-in-workplace-forage.pdf' },
+  { t: 'GenAI Powered Data Analytics', d: 'Completed 22 December 2026', img: 'assets/certificates/genai-data-analytics-forage-preview.png', pdf: 'assets/certificates/genai-data-analytics-forage.pdf' }
+];
+function openCert(i) {
+  const c = CERTS[i];
+  dlgBody.innerHTML = `<button class="dlg-x" type="button" data-close>Close</button><p class="idx">Certificate 0${i + 1}</p><h3 id="dlg-title">${esc(c.t)}</h3><p class="lead">Issuer: Forage. ${esc(c.d)}.</p><img src="${c.img}" alt="${esc(c.t)}, Forage certificate" width="1287" height="911" loading="lazy"><a class="btn btn-primary lnk" href="${c.pdf}" target="_blank" rel="noopener noreferrer">View Original Certificate ↗</a>`;
+  dlg.showModal();
+}
+$$('[data-case]').forEach(b => b.addEventListener('click', () => openCase(b.dataset.case)));
+$$('[data-cert]').forEach(b => b.addEventListener('click', () => openCert(+b.dataset.cert)));
+dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('[data-close]')) dlg.close(); });
+
+/* ---------- layered background: parallax grid and depth particles ---------- */
+const bg = $('#bg');
+let bgCtx = null, BG = null, bgW = 0, bgH = 0;
+function bgFrame(t, sy) {
+  if (!BG) BG = Array.from({ length: LOW ? 36 : 72 }, () => ({ x: Math.random(), y: Math.random(), z: Math.random(), p: Math.random() * 6 }));
+  if (!bgCtx) bgCtx = bg.getContext('2d');
+  if (bgW !== W || bgH !== H) { bgW = bg.width = W; bgH = bg.height = H; }
+  const c = bgCtx, tt = RM ? 0 : t;
+  c.clearRect(0, 0, W, H);
+  c.strokeStyle = `rgba(${FXC},0.06)`; c.lineWidth = 1;
+  const off = (sy * 0.25) % 120;
+  c.beginPath();
+  for (let y = -off; y < H; y += 120) { c.moveTo(0, y); c.lineTo(W, y); }
+  for (let x = 0; x < W; x += 120) { c.moveTo(x, 0); c.lineTo(x, H); }
+  c.stroke();
+  c.fillStyle = `rgba(${FXC},1)`;
+  for (const q of BG) {
+    const sp = 0.05 + q.z * 0.35;
+    const y = (((q.y * H - sy * sp - tt * 6 * q.z) % H) + H) % H;
+    const x = q.x * W + Math.sin(tt * 0.3 + q.p) * 14 * q.z;
+    c.globalAlpha = 0.12 + q.z * 0.4;
+    const s = 0.8 + q.z * 1.8;
+    c.fillRect(x, y, s, s);
+  }
+  c.globalAlpha = 1;
 }
 addEventListener('DOMContentLoaded', init);
 })();
