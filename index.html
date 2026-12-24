@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 :root{
-  --bg:#121512; --ink:#EEF1EA; --mu:#A3ACA4; --dim:#6E7870;
+  --bg:#121512; --ink:#F4F6F0; --mu:#C7CFC7; --dim:#9AA39B;
   --line:rgba(238,241,234,.14); --card:rgba(238,241,234,.04);
   --lime:#C6EC6B; --lime-ink:#141A0C; --teal:#6CC4B4;
   --sans:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -28,7 +28,8 @@ a{color:inherit}
 :focus-visible{outline:2px solid var(--lime);outline-offset:3px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--lime);color:var(--lime-ink);padding:8px 12px;z-index:99}
 
-#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.55}
+main,footer{text-shadow:0 0 14px rgba(18,21,18,.9),0 0 4px rgba(18,21,18,.8)}
 .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding-left:var(--gut);padding-right:max(20px,env(safe-area-inset-right,0px))}
 main,footer{position:relative;z-index:1}
 
@@ -285,7 +286,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="sec-head rv">
       <span class="mono eyebrow">Connecting the dots</span>
       <h2>Four lenses. One curious mind.</h2>
-      <p>Select an interest to see what it involves for me. The spiral turns as you scroll.</p>
+      <p>Select an interest to see what it involves for me.</p>
     </div>
 
     <div class="spiral-wrap rv" id="spiral">
