@@ -120,6 +120,19 @@ section{padding:clamp(88px,14vh,160px) 0;border-top:1px solid var(--line)}
 .cert img{width:100%;height:auto}
 .cert span{display:block;margin-top:12px;font:12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#3D463F}
 
+/* featured project card */
+.bb-card{border:1px solid var(--line);background:rgba(18,21,18,.72);padding:clamp(24px,4vw,48px)}
+.bb-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.bb-grid h3{font-size:22px;margin-bottom:14px}
+.bb-grid p{font-size:16px}
+.bb-list{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.bb-list li{border-top:1px solid var(--line);padding-top:12px;color:var(--mu);font-size:15px}
+.bb-list b{color:var(--ink);font-weight:500}
+.bb-links{display:flex;flex-wrap:wrap;gap:16px;margin-top:40px;padding-top:32px;border-top:1px solid var(--line)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--lime);color:var(--lime);box-shadow:none}
+@media (max-width:900px){.bb-grid{grid-template-columns:1fr;gap:32px}}
+
 /* contact */
 .contact-grid{display:grid;gap:0;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
 .channel{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:26px 0;text-decoration:none;color:var(--ink);min-height:44px;transition:color .3s,padding .3s}
@@ -177,6 +190,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <nav aria-label="Primary">
       <a href="#about">About</a>
       <a href="#ideas">Ideas</a>
+      <a href="#biobench">BioBench</a>
       <a href="#interests">Interests</a>
       <a href="#certificates">Certificates</a>
       <a href="#contact">Contact</a>
@@ -278,6 +292,44 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="biobench">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="mono eyebrow">Featured engineering project</span>
+      <h2>BioBench.</h2>
+      <p>An interactive biological workspace for DNA analysis and laboratory calculations, built as a static web app.</p>
+    </div>
+
+    <article class="bb-card rv">
+      <div class="bb-grid">
+        <div>
+          <h3>The scientific problems it addresses</h3>
+          <p>Biology students and lab workers often redo the same routine steps by hand: counting bases, writing the complementary strand, translating a coding sequence, and working out how much solute or stock solution to use. BioBench puts these steps in one place, so each result can be checked against its inputs.</p>
+          <ul class="bb-list">
+            <li><b>Sequence analysis:</b> nucleotide composition, sequence length and GC content.</li>
+            <li><b>Sequence conversion:</b> reverse complement, DNA to RNA transcription, and protein translation.</li>
+            <li><b>Solution preparation:</b> molarity, dilution (stock and diluent volumes) and the mass needed for a target concentration.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>How it is built</h3>
+          <p>The public site is written in HTML, CSS and JavaScript. The calculations run in the browser, so no data is sent to a server. The original application was written in Python and Flask. Deployment uses GitHub Pages, with GitHub Actions.</p>
+          <p class="mono" style="margin-top:24px">Status</p>
+          <p>Deployed and reachable. The seven tools are live. I have not yet checked every calculation against reference values, so treat results as a learning tool, not as verified lab output.</p>
+        </div>
+      </div>
+      <div class="bb-links">
+        <a class="btn" href="https://prismlabs12-create.github.io/BioBench/" target="_blank" rel="noopener">Live demo
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/prismlabs12-create/BioBench" target="_blank" rel="noopener">Source code
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6"/></svg>
+        </a>
+      </div>
+    </article>
   </div>
 </section>
 
